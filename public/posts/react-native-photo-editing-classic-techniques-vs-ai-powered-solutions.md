@@ -4,9 +4,9 @@ title: "React Native Photo Editing: When Do You Need AI?"
 description: Build a hair-color preview in React Native, learn when to use segmentation, and fix a common bug that shifts the mask when you export a photo.
 author: Vijay T
 coverImage: ""
-type: ar
+type: ex
 createdTime: 2026-12-29T19:27:41.691Z
-updatedTime: 2026-12-29T20:23:26.464Z
+updatedTime: 2026-12-29T20:25:09.060Z
 chatId: f83d2d96-e8fc-4e9d-b583-fe3d0d007f79
 redirects: []
 ---
