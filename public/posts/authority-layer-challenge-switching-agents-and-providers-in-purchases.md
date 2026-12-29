@@ -77,7 +77,7 @@ A signed request addressed to register A fails this check at a register with a d
 
 Imagine both retailers could read a common authorization and verify the buyer’s signature. Each checks the laptop specifications and price. Each sees permission to accept. They process the order at almost the same time.
 
-![A single approval branches to two providers. Each accepts, creating two obligations.](https://mi1mcj9dcwugbxyr.public.blob.vercel-storage.com/blog/zlar-switching-providers/two-providers.png)
+![A single approval branches to two providers. Each accepts, creating two obligations.](/posts/images/4438fc30e0112007ed762a7ce847b04329b0f8ab766e018d92d3082dd4c6c1f7.png)
 
 Each provider could verify that the buyer approved a purchase. Neither established that the other provider hadn’t already used that approval.
 
@@ -99,7 +99,7 @@ result=disk.receipt(key)
 self.assertTrue(receipt_ok(result,self.r.pins['services'][0],self.r.book,packet))
 ```
 
-![An authorized process reopens the original register and verifies a stored receipt against the exact signed request.](https://mi1mcj9dcwugbxyr.public.blob.vercel-storage.com/blog/zlar-switching-providers/lost-reply.png)
+![An authorized process reopens the original register and verifies a stored receipt against the exact signed request.](/posts/images/71d072e753904c468e8d5b03e6106dbde22ee4c0f9ff71825a285869ecebdfa6.png)
 
 The test checks the receipt against the expected service key, register and original packet. The caller can recover the recorded result without placing another order.
 
@@ -142,7 +142,7 @@ A simplified authorization might look like this.
 
 This JSON illustrates the idea. It isn’t a ZLAR request format.
 
-![Both providers submit the same order identity to a shared decision point. Only one acceptance can consume the authorization.](https://mi1mcj9dcwugbxyr.public.blob.vercel-storage.com/blog/zlar-switching-providers/shared-register.png)
+![Both providers submit the same order identity to a shared decision point. Only one acceptance can consume the authorization.](/posts/images/7903833983c822777604f47b6f4e5b63a4db24a71e37130f8d751dc319ce6f5e.png)
 
 The most important part of the design is the agreement between the providers. Suppose both check availability at 10:00. Both get a yes. At 10:01 each accepts in its own system. The shared lookup hasn’t prevented a duplicate purchase.
 
