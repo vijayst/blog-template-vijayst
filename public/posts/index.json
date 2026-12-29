@@ -325,6 +325,32 @@
     "sha": "348b56dd92e6657f4302d2bd18cde01a00f4a0a1"
   },
   {
+    "slug": "hire-more-or-raise-salaries-the-economic-choice-is-clear",
+    "title": "Hire More or Raise Salaries? The Economic Choice is Clear",
+    "description": "Should you hire more or give raises? Discover why paying your existing team 20% more is financially smarter and operationally faster than adding headcount.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-08-03T20:32:03.359Z",
+    "updatedTime": "2026-08-03T20:32:03.359Z",
+    "chatId": "19aa50bc-20a3-4184-a157-1832661c021c",
+    "redirects": [],
+    "sha": "d10141579bbea7fb6e4554fa46a45fd330d57c47"
+  },
+  {
+    "slug": "why-changing-your-domain-won-t-fix-traffic",
+    "title": "Why Changing Your Domain Won't Fix Traffic",
+    "description": "Low traffic? Don't rebrand. Learn why changing your domain name hurts SEO and how to fix your B2B feedback strategy with better marketing instead.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-08-03T01:45:58.163Z",
+    "updatedTime": "2026-08-03T01:45:58.163Z",
+    "chatId": "c67530d2-266d-4399-8f51-16e1cb3a5542",
+    "redirects": [],
+    "sha": "813d95e01b06de89e24a6bb60dd00b853ec86e89"
+  },
+  {
     "slug": "how-ai-works-transformers-attention-and-diffusion",
     "title": "How AI Works: Transformers, Attention, and Diffusion",
     "description": "Discover the engines behind ChatGPT and Midjourney. We break down Encoders, Decoders, Self-Attention, and Diffusion models simply.",
@@ -390,6 +416,32 @@
     "sha": "71bffeb66b52ccf07a19515b6372d4b50493657e"
   },
   {
+    "slug": "how-to-scout-the-next-cerebras-or-snowflake",
+    "title": "How to Scout the Next Cerebras or Snowflake",
+    "description": "Want to find the next Snowflake? Learn how to scout deep tech giants in hardware, software, and manufacturing before they go mainstream.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-07-25T17:17:29.505Z",
+    "updatedTime": "2026-07-25T17:17:29.505Z",
+    "chatId": "a07b1df1-e360-403b-98df-81e719d2aedb",
+    "redirects": [],
+    "sha": "56e66b9bf738887064eb711a59e7346cf971f93d"
+  },
+  {
+    "slug": "dead-website-vs-live-app-where-to-focus",
+    "title": "Dead Website vs. Live App: Where to Focus?",
+    "description": "Dead website vs living app? Focus 100% on the app. Stop monetizing and ignore LLCs. Learn how to prioritize traction for real growth.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-07-24T03:49:55.228Z",
+    "updatedTime": "2026-07-24T03:49:55.228Z",
+    "chatId": "48ff1c75-2932-4b63-bf1d-a26a524bb71a",
+    "redirects": [],
+    "sha": "ed2f402ef593dfe3b5b32c49deed3b4d7da9fbfe"
+  },
+  {
     "slug": "get-your-side-project-seen-by-ai-models",
     "title": "Get Your Side Project Seen by AI Models",
     "description": "Learn where indie hackers should list projects to get noticed by AI models like ChatGPT and Perplexity without using fake local listings.",
@@ -432,6 +484,21 @@
     "sha": "2363a7c1be6cd0610572e332d234fd295b966084"
   },
   {
+    "slug": "best-noise-cancelling-headphones-premium-to-budget",
+    "title": "Best Noise-Cancelling Headphones: Premium to Budget",
+    "description": "From Sony XM5 to budget Anker picks, find the perfect noise-cancelling headphones for your needs and budget in our comprehensive guide.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-07-12T20:59:37.052Z",
+    "updatedTime": "2026-07-12T20:59:37.052Z",
+    "chatId": "0549b1db-66e7-4de6-973c-28c2493a15a5",
+    "redirects": [
+      "0549b1db-66e7-4de6-973c-28c2493a15a5"
+    ],
+    "sha": "c388869c1447b3ea728a80f68d7283616d754e75"
+  },
+  {
     "slug": "a-low-friction-blueprint-for-multiple-products",
     "title": "A Low-Friction Blueprint for Multiple Products",
     "description": "Stop cold calling. Learn to market your SaaS and apps using SEO, partnerships, and cross-promotion. A sustainable guide for introverted founders.",
@@ -462,6 +529,21 @@
     "sha": "c88c62f6e76851b2444bb4b0e564a94d220a68df"
   },
   {
+    "slug": "why-my-website-had-zero-visitors",
+    "title": "Why My Website Had Zero Visitors",
+    "description": "My new site had zero visits despite good SEO. Learn the hard truth about search indexing, passive marketing failure, and why branding matters for traffic.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-07-04T03:45:11.170Z",
+    "updatedTime": "2026-07-04T03:45:11.170Z",
+    "chatId": "61924920-5f75-4a2b-940d-98e90664f05b",
+    "redirects": [
+      "61924920-5f75-4a2b-940d-98e90664f05b"
+    ],
+    "sha": "deee2da0238ff9124c7b99cc97092e4bc43f04fa"
+  },
+  {
     "slug": "answer-engine-optimization-how-to-audit-your-website",
     "title": "Answer Engine Optimization: How to Audit Your Website",
     "description": "Learn how to perform an AEO audit to capture featured snippets. Discover essential tools to rate your site and master the \"zero-click\" search era.",
@@ -475,6 +557,21 @@
       "59b4cd32-8870-43f6-9b89-722ea8856aca"
     ],
     "sha": "c044687b0f9114fe8c66f2ca330ff2d6cc080e7b"
+  },
+  {
+    "slug": "how-to-fix-zero-app-downloads-on-google-play",
+    "title": "How to Fix Zero App Downloads on Google Play",
+    "description": "Get more app downloads! Learn how to pivot from generic apps to discoverable hits using specific keywords and avoiding common Google Play Store pitfalls.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-07-02T22:15:25.900Z",
+    "updatedTime": "2026-07-02T22:15:25.900Z",
+    "chatId": "fd4ac7a6-baad-4d2b-a2e2-1eccd1d9226a",
+    "redirects": [
+      "fd4ac7a6-baad-4d2b-a2e2-1eccd1d9226a"
+    ],
+    "sha": "ef67838ee5fafcdba3e92d9fc726fcb76854a91e"
   },
   {
     "slug": "from-seo-to-aeo-the-ai-optimization-guide",
@@ -537,6 +634,21 @@
     "sha": "d2a3f87bdd7c33186506566f4b9e40428c59a3e4"
   },
   {
+    "slug": "zero-budget-marketing-for-lazy-android-developers",
+    "title": "Zero-Budget Marketing for Lazy Android Developers",
+    "description": "Learn how to market your Android app with zero ads. Use code-driven strategies, ASO hacks, and smart shareability features to grow without money.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-06-23T15:20:13.086Z",
+    "updatedTime": "2026-06-23T15:20:13.086Z",
+    "chatId": "15c8667b-59d8-4baa-b43e-6ce3be8c0c3d",
+    "redirects": [
+      "15c8667b-59d8-4baa-b43e-6ce3be8c0c3d"
+    ],
+    "sha": "29f88c3ffc5bdc0aab3041f0bc8f18577714fe8a"
+  },
+  {
     "slug": "naming-a-federal-business-why-simplicity-won",
     "title": "Naming a Federal Business: Why Simplicity Won",
     "description": "Explore the journey of naming a Canadian federal business. Learn why legal availability and branding made \"Vijay T Labs Inc.\" the final choice.",
@@ -550,6 +662,37 @@
       "8fd67d5d-b152-46d9-b69e-7ba343b49c54"
     ],
     "sha": "9ac9b6e7e115f4e9efafb48531a0cdfa6b6d2bfb"
+  },
+  {
+    "slug": "why-my-ai-app-got-zero-downloads-how-i-fixed-it",
+    "title": "Why My AI App Got Zero Downloads & How I Fixed It",
+    "description": "I published an AI course app but got zero downloads. Discover my mistakes with naming, ASO, and visibility, plus the strategy I used to fix the cold start problem.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-06-19T19:25:39.235Z",
+    "updatedTime": "2026-06-19T19:25:39.235Z",
+    "chatId": "66fc086b-6cc5-4f32-9d80-e21b344dafe5",
+    "redirects": [
+      "66fc086b-6cc5-4f32-9d80-e21b344dafe5"
+    ],
+    "sha": "db296c24e8ef77abf00a580db0d52be3a5df9120"
+  },
+  {
+    "slug": "marketing-free-developer-tools-without-going-viral",
+    "title": "Marketing Free Developer Tools Without Going Viral",
+    "description": "Stop screaming into the void. Learn guerrilla marketing tactics like GitHub sniper, Reddit bio tricks, and code-first demos to grow your free dev tool.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-06-17T02:32:46.779Z",
+    "updatedTime": "2026-06-17T02:32:46.779Z",
+    "chatId": "5111d28e-05d0-4a16-b804-67fadfd46791",
+    "redirects": [
+      "5111d28e-05d0-4a16-b804-67fadfd46791",
+      "marketing-for-indie-devs-no-spam-just-sniping"
+    ],
+    "sha": "602882f6ddb46594fc2ab097855a0fb03aefabe3"
   },
   {
     "slug": "top-groq-alternatives-for-fast-audio-transcription",
@@ -582,6 +725,21 @@
     "sha": "34a0f859243b50fc788904db44cff8c35b839aab"
   },
   {
+    "slug": "solo-saas-marketing-sell-without-cold-calling",
+    "title": "Solo SaaS Marketing: Sell Without Cold Calling",
+    "description": "Stop cold calling local businesses. Learn 5 smart marketing strategies like Product-Led Growth and AppSumo to automate your SaaS sales and attract ideal customers.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-06-10T03:16:29.390Z",
+    "updatedTime": "2026-06-10T03:16:29.390Z",
+    "chatId": "d92813c2-bcd8-40af-934b-ad837c179e1e",
+    "redirects": [
+      "d92813c2-bcd8-40af-934b-ad837c179e1e"
+    ],
+    "sha": "bb9f1a084063f570fb8c0eca91a64c62ff9e43e6"
+  },
+  {
     "slug": "fixing-online-education-with-ai-micro-learning",
     "title": "Fixing Online Education with AI Micro-Learning",
     "description": "Stop wasting time on what you know. This AI-powered learning concept offers granular test-outs and 5-minute lessons for efficient upskilling.",
@@ -595,6 +753,22 @@
       "d2f3c3eb-b489-4cf8-b97e-f75cbcea6c72"
     ],
     "sha": "960b9b606ac3d7e6e668ad968c59a94e9262fc17"
+  },
+  {
+    "slug": "the-perfect-one-person-startup-idea",
+    "title": "The Perfect One-Person Startup Idea",
+    "description": "Stop building AI wrappers. Learn how to find a defensible one-person startup idea by mining public data for actionable business intelligence.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-05-23T13:35:22.503Z",
+    "updatedTime": "2026-05-23T13:35:22.503Z",
+    "chatId": "0d72b506-8567-4ec9-8ca7-4e38f5090b89",
+    "redirects": [
+      "0d72b506-8567-4ec9-8ca7-4e38f5090b89",
+      "finding-a-defensible-startup-idea-in-the-age-of-ai"
+    ],
+    "sha": "1ca3e2ef7cdb6f57057a4c1f82caeee2163bb432"
   },
   {
     "slug": "cloudflare-vs-google-analytics-why-the-numbers-don-t-match",
@@ -628,6 +802,21 @@
     "sha": "ed290420a683e8ca20c82019a5cfdf044d8f86f6"
   },
   {
+    "slug": "from-idea-to-income-solo-developer-s-guide-to-building-selling-an-ai-agent",
+    "title": "From Idea to Income: Solo Developer's Guide to Building & Selling an AI Agent",
+    "description": "Learn to select a profitable niche, quickly build an AI agent with LangChain & OpenAI, pick the right business model, launch, and scale—all as a solo developer.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-03-12T01:07:26.388Z",
+    "updatedTime": "2026-03-12T01:07:26.388Z",
+    "chatId": "eeac9eb6-5800-4498-a134-7ce3e629c059",
+    "redirects": [
+      "eeac9eb6-5800-4498-a134-7ce3e629c059"
+    ],
+    "sha": "dab0c8f9c5736db733b31c6e179daac93a25822c"
+  },
+  {
     "slug": "webrtc-vs-websockets-when-to-use-each-for-real-time-apps",
     "title": "WebRTC vs WebSockets: When to Use Each for Real‑Time Apps",
     "description": "Explore the differences between WebRTC and WebSockets—transport, latency, security, scalability—and see which fits video calls, chat, gaming or telemetry.",
@@ -656,6 +845,21 @@
       "0a1ca52e-64cc-4dff-9adf-85f9ed09c554"
     ],
     "sha": "5771b5c585ddb081f0107172081c997d56f90369"
+  },
+  {
+    "slug": "detecting-circular-ref-in-json-schema-with-next-js-typescript",
+    "title": "Detecting Circular $ref in JSON Schema with Next.js & TypeScript",
+    "description": "Learn to detect circular $ref loops in JSON Schema for Next.js—using a Set‑based client check and json-schema-ref-parser for server‑side validation.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-03-08T03:42:24.497Z",
+    "updatedTime": "2026-03-08T03:42:24.497Z",
+    "chatId": "51abc437-4797-4ca9-ac25-b781696d28bc",
+    "redirects": [
+      "51abc437-4797-4ca9-ac25-b781696d28bc"
+    ],
+    "sha": "86dc173a60710f41118386e19140478fa3d9d537"
   },
   {
     "slug": "deploy-automated-pr-preview-environments-with-aws-copilot-and-github-actions",
@@ -716,6 +920,21 @@
       "fc70c93f-bdf8-4a54-bd57-7f09cb017553"
     ],
     "sha": "2cde70cad5c676470e1a4616db4016cffa87c35b"
+  },
+  {
+    "slug": "how-long-does-a-1-3-gb-docker-image-pull-take-practical-estimates-speed-tips",
+    "title": "How Long Does a 1.3 GB Docker Image Pull Take? Practical Estimates & Speed Tips",
+    "description": "Pull times for a 1.3 GB Docker image from Docker Hub vs. Amazon ECR on EC2, with quick speed‑up tips.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ar",
+    "createdTime": "2026-03-08T03:41:48.123Z",
+    "updatedTime": "2026-03-08T03:41:48.123Z",
+    "chatId": "cbf647c3-4aeb-45b0-9e0d-7cec989d5cc1",
+    "redirects": [
+      "cbf647c3-4aeb-45b0-9e0d-7cec989d5cc1"
+    ],
+    "sha": "fbf9380a86d175a84c886ca3e2d7f77ad09b2c9c"
   },
   {
     "slug": "composable-auth-checks-in-javascript-with-higher-order-functions",
