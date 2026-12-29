@@ -1,0 +1,798 @@
+[
+  {
+    "slug": "authority-layer-challenge-switching-agents-and-providers-in-purchases",
+    "title": "Authority Layer Challenge: Switching Agents and Providers in Purchases",
+    "description": "Explore how ZLAR's Authority Layer manages agent handoffs and provider changes, ensuring safe, auditable decisions when switching purchase channels.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-29T18:10:47.895Z",
+    "updatedTime": "2026-12-29T18:10:47.895Z",
+    "chatId": "111a3391-1874-4074-91c7-a9d0fbf3a978",
+    "redirects": [],
+    "sha": "9e7c7bef8ee17a262120f6204ae4368cd2238c69"
+  },
+  {
+    "slug": "navigating-the-zlar-authority-layer-from-signed-request-to-note-retrieval",
+    "title": "Navigating the ZLAR Authority Layer: From Signed Request to Note Retrieval",
+    "description": "Learn how five key Python files in the ZLAR Authority Layer guide a delivery from request approval to recipient access, and which line can halt it.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-29T17:18:43.107Z",
+    "updatedTime": "2026-12-29T17:18:43.107Z",
+    "chatId": "a413dd05-2566-4a41-bdf5-ff38ade84066",
+    "redirects": [],
+    "sha": "17e27f973f42cb643ea8d09c5216f4b84cd6b331"
+  },
+  {
+    "slug": "why-a-committed-note-refuses-to-read-inside-zlar-authority-layer-walkthrough",
+    "title": "Why a Committed Note Refuses to Read – Inside ZLAR Authority Layer Walkthrough",
+    "description": "Explore why a note fails to read after commit in ZLAR's Authority Layer, covering commit, deliver, read steps and the authority checks behind them.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-29T17:14:52.475Z",
+    "updatedTime": "2026-12-29T17:14:52.475Z",
+    "chatId": "53079d99-4bd0-43a6-a981-9f54a82ea75a",
+    "redirects": [],
+    "sha": "644b06e2b23f9a0d47fc3e53f9b363e625a6d74c"
+  },
+  {
+    "slug": "zlar-authority-layer-managing-multi-assistant-booking-consent",
+    "title": "ZLAR Authority Layer: Managing Multi‑Assistant Booking Consent",
+    "description": "Explore how ZLAR's Authority Layer ensures safe handoffs between AI assistants, preventing duplicate flight bookings while respecting user approvals.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-28T19:48:02.211Z",
+    "updatedTime": "2026-12-28T19:55:51.895Z",
+    "chatId": "dd727015-3ee3-4c09-a969-c77435dcf274",
+    "redirects": [],
+    "sha": "e355a9e2f5a85c93aad4940f869334fae8fd6e23"
+  },
+  {
+    "slug": "building-a-remote-mcp-server-for-lifelike-ai-video-production",
+    "title": "Building a Remote MCP Server for Lifelike AI Video Production",
+    "description": "Learn how to design a unified MCP server, async job queue, and storage to script, voice, and render AI videos with perfect lip sync and character consistency.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-27T03:34:56.243Z",
+    "updatedTime": "2026-12-27T03:34:56.243Z",
+    "chatId": "5800a15a-63ad-4f53-8b25-378740b125f3",
+    "redirects": [],
+    "sha": "7996b51c69a64fc8b9fc32f71d6d7ea4dbed24ad"
+  },
+  {
+    "slug": "designing-a-mobile-desmos-style-graphing-calculator-for-sat-practice-apps",
+    "title": "Designing a Mobile Desmos‑Style Graphing Calculator for SAT Practice Apps",
+    "description": "Explore a split‑pane, draggable bottom‑sheet UI that keeps questions visible while offering a full‑screen graphing calculator on portrait phones.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-27T03:18:42.851Z",
+    "updatedTime": "2026-12-27T03:19:22.069Z",
+    "chatId": "2fb6f719-c041-436b-b44c-0809f4bfe618",
+    "redirects": [],
+    "sha": "5375329bf091bd3848019109ba4e1514d454a7c5"
+  },
+  {
+    "slug": "beyond-claudia-5-virtual-characters-2-ways-to-build-your-own-ai-singer",
+    "title": "Beyond Claudia: 5 Virtual Characters & 2 Ways to Build Your Own AI Singer",
+    "description": "Explore five AI avatars like Rain, Snow, Unity‑Chan, Hatsune Miku, and Megurine Luka, plus two methods to create a custom AI singer for videos.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-25T19:12:38.540Z",
+    "updatedTime": "2026-12-25T19:12:56.338Z",
+    "chatId": "f9934e5d-740c-46b5-89b5-32d91610efef",
+    "redirects": [],
+    "sha": "46e6ebf659eb334be2edad1a24e21ddd57ecab29"
+  },
+  {
+    "slug": "create-an-ai-generated-music-video-like-telosapien-s-working-as-intended",
+    "title": "Create an AI‑Generated Music Video Like Telosapien’s \"Working as Intended\"",
+    "description": "Step‑by‑step guide to replicating the viral AI music video with locked‑in characters, fast cuts, lip‑sync, and DIY tool stacks.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-24T18:25:14.880Z",
+    "updatedTime": "2026-12-24T18:26:36.534Z",
+    "chatId": "448bf966-2250-4fc5-8adc-3cf8ce188261",
+    "redirects": [],
+    "sha": "5dad3d8cf84b13a76207fd0693991e3ac1e08671"
+  },
+  {
+    "slug": "channel-by-channel-playbook-to-get-ai-agents-to-crack-the-bramah-challenge",
+    "title": "Channel‑by‑Channel Playbook to Get AI Agents to Crack the Bramah Challenge",
+    "description": "A practical guide for AI‑agent builders: use benchmark‑plus‑bounty messaging across Discords, MCP, crypto security, X, and Hacker News to drive real attempts.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-10T00:33:28.637Z",
+    "updatedTime": "2026-12-10T00:39:34.652Z",
+    "chatId": "b63886b1-a2d5-44bb-baf7-688b6619a2ab",
+    "redirects": [],
+    "sha": "00251da9bde7e3e481ffa2248e4e330b38bf3914"
+  },
+  {
+    "slug": "the-bramah-challenge-test-ai-agents-by-trying-to-pick-our-crypto-lock",
+    "title": "The Bramah Challenge: Test AI Agents by Trying to Pick Our Crypto Lock",
+    "description": "Join the Bramah Challenge—prove an AI can bypass our two‑step approval lock and steal funds for a 100 USDC reward.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-10T00:31:48.975Z",
+    "updatedTime": "2026-12-10T00:37:57.098Z",
+    "chatId": "aacfdae1-8c5c-4518-bc1a-2c260d8f2cac",
+    "redirects": [],
+    "sha": "8b5672330e98cfb22d1458417efbc5fc8fb3c5cc"
+  },
+  {
+    "slug": "merkle-trees-explained-simple-steps-proofs-and-real-world-uses",
+    "title": "Merkle Trees Explained: Simple Steps, Proofs, and Real‑World Uses",
+    "description": "Learn how Merkle trees work, from building hashes to verifying items with tiny proofs, and see their role in Bitcoin, Ethereum, Git and airdrops.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-07T17:29:18.666Z",
+    "updatedTime": "2026-12-07T17:29:18.666Z",
+    "chatId": "ab23d913-0008-4abb-9114-c0ba798f1ce8",
+    "redirects": [],
+    "sha": "6c52f5ac2e110a31b19acccb8e6f067867361ebf"
+  },
+  {
+    "slug": "proven-ways-to-promote-your-sat-prep-app-to-students",
+    "title": "Proven Ways to Promote Your SAT Prep App to Students",
+    "description": "Discover cheap, high-impact tactics—daily video questions, Reddit/Discord presence, timed pushes, optimized store listings, referrals, and more—to quickly grow your SAT prep app.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-05T22:42:22.194Z",
+    "updatedTime": "2026-12-05T22:42:22.194Z",
+    "chatId": "6812f7f2-277f-4103-9663-ceab582cd735",
+    "redirects": [],
+    "sha": "4c453eb4770b4dbb2c1c692721d1171ffe378730"
+  },
+  {
+    "slug": "quantum-threat-to-banking-what-breaks-when-public-key-crypto-fails",
+    "title": "Quantum Threat to Banking: What Breaks When Public-Key Crypto Fails",
+    "description": "Explore how a quantum computer would shatter RSA/ECC in banks, exposing logins, apps, payments, and interbank messaging while symmetric crypto stays safe.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-11-30T19:49:47.091Z",
+    "updatedTime": "2026-11-30T19:57:50.330Z",
+    "chatId": "71641047-6ff1-4877-9236-b8943c689830",
+    "redirects": [],
+    "sha": "b9b8dbdb2570b326df9bc97104c0a39bd6f03543"
+  },
+  {
+    "slug": "is-a-promo-code-site-for-paid-ios-mac-apps-viable-a-reality-check",
+    "title": "Is a Promo Code Site for Paid iOS & Mac Apps Viable? A Reality Check",
+    "description": "A deep dive into the challenges of building a site that lists App Store promo codes, covering supply limits, trust issues, audience value, and developer incentives.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-11-19T03:42:14.111Z",
+    "updatedTime": "2026-11-19T03:42:14.111Z",
+    "chatId": "b3664155-5719-4dac-83f4-22eddb76aa74",
+    "redirects": [],
+    "sha": "12fe7b2e73a78e96ab743885356ec18e7d8dcc70"
+  },
+  {
+    "slug": "fixing-www-redirects-for-cloudflare-workers-custom-domains",
+    "title": "Fixing www Redirects for Cloudflare Workers Custom Domains",
+    "description": "Learn why www.example.com returned a 522 error on Cloudflare Workers and how to add a proxied DNS record, create a redirect rule, and enable HTTPS for seamless 301 redirects.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-11-10T03:35:16.181Z",
+    "updatedTime": "2026-11-10T03:35:16.181Z",
+    "chatId": "f6c23acb-634e-4894-b01a-6267b58ba87f",
+    "redirects": [],
+    "sha": "df835143eac02ab83f33b089999f07e870310a5a"
+  },
+  {
+    "slug": "understanding-irt-how-the-sat-measures-skill-with-b-and-item-difficulty",
+    "title": "Understanding IRT: How the SAT Measures Skill with θ, b, and Item Difficulty",
+    "description": "Learn how the Digital SAT uses Item Response Theory, the ability score θ, and question difficulty (b) to turn raw answers into a 200‑800 score.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-11-01T04:05:23.748Z",
+    "updatedTime": "2026-11-01T04:06:25.753Z",
+    "chatId": "6e5c1e48-5b7e-41e0-a60d-e1bba5b0d4f6",
+    "redirects": [],
+    "sha": "4e42aab20b6ec795188bda9de8e663843f9690ad"
+  },
+  {
+    "slug": "service-as-software-turning-services-into-first-class-code-artifacts",
+    "title": "Service as Software: When the Software Does the Work",
+    "description": "How enterprises are moving from Software as a service to Service as software",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-10-28T00:10:43.977Z",
+    "updatedTime": "2026-10-28T00:35:37.155Z",
+    "chatId": "d389b909-275c-45c0-aff2-d19dd8165f0e",
+    "redirects": [],
+    "sha": "8177bc9ef3fae75ff408de2952e9aa83113b8c27"
+  },
+  {
+    "slug": "splitting-zlar-on-chain-limits-user-devices-and-off-chain-coordination",
+    "title": "Letting a cloud agent pay from MetaMask on an iPhone",
+    "description": "An autonomous agent can prepare a payment. It should not be able to invent the authority for that payment",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-10-09T00:37:02.107Z",
+    "updatedTime": "2026-10-11T19:44:45.951Z",
+    "chatId": "5408f13d-84d6-4ffb-aa32-ae8e3046786c",
+    "redirects": [],
+    "sha": "bdada3259c2757964940aa4ffefa9f2458a00c43"
+  },
+  {
+    "slug": "how-mobile-wallets-secure-payments-tokens-cryptograms-and-counters",
+    "title": "How Mobile Wallets Secure Payments: Tokens, Cryptograms, and Counters",
+    "description": "Learn how Apple and Google wallets protect your card with tokenization, per‑transaction cryptograms, secret keys, and a rolling counter.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-10-06T04:06:51.972Z",
+    "updatedTime": "2026-10-06T04:06:51.972Z",
+    "chatId": "f33b7280-609d-4065-9a65-a069f8626b2d",
+    "redirects": [],
+    "sha": "df2badac5656148e557fab508c942cc932a02cee"
+  },
+  {
+    "slug": "traceability-vs-auditability-why-following-the-chain-isn-t-the-same-as-trusting-it",
+    "title": "Traceability vs. Auditability: Why Following the Chain Isn’t the Same as Trusting It",
+    "description": "Explore the difference between traceability and auditability, how they complement each other, and why both are essential for reliable systems.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-10-06T00:09:23.944Z",
+    "updatedTime": "2026-10-06T00:10:13.349Z",
+    "chatId": "6d7622e7-fc62-459e-9034-d52253e13b9a",
+    "redirects": [],
+    "sha": "c23cb94217d88e28fed5b9ddb804eb8ee0586400"
+  },
+  {
+    "slug": "guided-ar-kitchen-renovation-measuring-walls-not-corners",
+    "title": "Guided AR Kitchen Renovation: Measuring Walls, Not Corners",
+    "description": "Learn a unified iOS/Android workflow for accurate kitchen scans—tap two points per wall, auto‑generate hidden corners, verify with laser, and export a detailed RoomModel.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-10-04T03:34:41.437Z",
+    "updatedTime": "2026-10-04T03:34:41.437Z",
+    "chatId": "3310fd1c-16ff-4af6-9ad4-250e4bc9cb8b",
+    "redirects": [],
+    "sha": "f4fbddcd03f087a495fac79954fcd9be1b4e26ec"
+  },
+  {
+    "slug": "react-19-preview-concurrent-rendering-2-0-server-components-v2-jsx-compiler",
+    "title": "React 19 Features: Concurrent Rendering 2.0, Server Components v2 & JSX Compiler",
+    "description": "Explore the React 19 features: default concurrent rendering, next‑gen Server Components, and a static JSX compiler that auto‑optimizes code.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-09-29T03:16:35.022Z",
+    "updatedTime": "2026-09-29T03:17:22.914Z",
+    "chatId": "8924e791-092b-4032-a709-e5c0baf426b1",
+    "redirects": [],
+    "sha": "042430cd8d9b4182485c4707cffbe5e0a68b2041"
+  },
+  {
+    "slug": "client-only-lazy-loading-with-skeleton-context-in-next-js",
+    "title": "Client‑Only Lazy Loading with Skeleton Context in Next.js",
+    "description": "Create a client‑only HOC that lazy‑loads components in Next.js, shows a skeleton via Context, and disables SSR.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-09-20T01:53:18.265Z",
+    "updatedTime": "2026-09-20T01:53:18.265Z",
+    "chatId": "8a7354f6-09cd-444f-93f3-60a51f0a6f42",
+    "redirects": [],
+    "sha": "d485a205de3905b42043e2c11df3ae0f356d4616"
+  },
+  {
+    "slug": "simplifying-authorization-with-cedar-and-the-entity-store",
+    "title": "Simplifying Authorization with Cedar and the Entity Store",
+    "description": "Explore Cedar, AWS's open-source policy engine. Learn how the Entity Store enables fine-grained, relationship-based authorization without messy code.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-08-13T04:11:00.219Z",
+    "updatedTime": "2026-08-13T04:11:00.219Z",
+    "chatId": "b2eda1a1-5366-41f5-beba-54dcf67e1f76",
+    "redirects": [],
+    "sha": "348b56dd92e6657f4302d2bd18cde01a00f4a0a1"
+  },
+  {
+    "slug": "how-ai-works-transformers-attention-and-diffusion",
+    "title": "How AI Works: Transformers, Attention, and Diffusion",
+    "description": "Discover the engines behind ChatGPT and Midjourney. We break down Encoders, Decoders, Self-Attention, and Diffusion models simply.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-08-01T02:02:57.239Z",
+    "updatedTime": "2026-08-01T02:02:57.239Z",
+    "chatId": "be45625a-23e8-499d-9c97-d39734d73c12",
+    "redirects": [],
+    "sha": "2b80bcba73c045c58da1346600e20b5b639037b1"
+  },
+  {
+    "slug": "clone-github-repos-in-next-js-via-supabase-storage",
+    "title": "Clone GitHub Repos in Next.js via Supabase Storage",
+    "description": "Learn how to clone and access GitHub repositories in your Next.js app using Supabase Storage, avoiding serverless file system limitations.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-31T22:42:06.481Z",
+    "updatedTime": "2026-07-31T22:42:06.481Z",
+    "chatId": "ae765933-00fb-4a06-878f-22787ad8b60c",
+    "redirects": [],
+    "sha": "fb2d3fbeaa477ebffd98ef4b2b77795c30551b88"
+  },
+  {
+    "slug": "build-a-react-editor-in-the-browser-with-webcontainers",
+    "title": "Build a React Editor in the Browser with WebContainers",
+    "description": "Learn to build a snappy React code editor using client-side WebContainers. Eliminate server latency and costs by running Node.js directly in the browser.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-30T00:24:08.360Z",
+    "updatedTime": "2026-07-30T00:24:08.360Z",
+    "chatId": "f12ccd7d-6566-4274-a6aa-9d14f810c011",
+    "redirects": [],
+    "sha": "cf27ea7f692bfe328bd4393c975c6ec9ef3d4086"
+  },
+  {
+    "slug": "managing-data-skew-partition-by-time-not-entity",
+    "title": "Managing Data Skew: Partition by Time, Not Entity",
+    "description": "Manage data skew in a 300M row table effectively. Learn why range partitioning by timestamp beats entity partitioning for performance, TTL, and maintenance.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-29T23:24:47.392Z",
+    "updatedTime": "2026-07-29T23:24:47.392Z",
+    "chatId": "60a3442a-5355-4df6-b4d1-7b220035c9fb",
+    "redirects": [],
+    "sha": "e7800911653e6d872480959cefa1e06e723f91d7"
+  },
+  {
+    "slug": "engineering-production-ready-ai-agents",
+    "title": "Engineering Production-Ready AI Agents",
+    "description": "Build scalable, safe AI agents. Learn key architecture patterns, security guardrails for code execution, and the best tools for observability in production.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-26T23:41:28.850Z",
+    "updatedTime": "2026-07-26T23:41:28.850Z",
+    "chatId": "7312f6a5-f54e-4c49-8712-eedff1943d16",
+    "redirects": [],
+    "sha": "71bffeb66b52ccf07a19515b6372d4b50493657e"
+  },
+  {
+    "slug": "get-your-side-project-seen-by-ai-models",
+    "title": "Get Your Side Project Seen by AI Models",
+    "description": "Learn where indie hackers should list projects to get noticed by AI models like ChatGPT and Perplexity without using fake local listings.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-18T02:32:11.812Z",
+    "updatedTime": "2026-07-18T02:32:11.812Z",
+    "chatId": "ca841d03-be89-4152-9cff-7313d7427b24",
+    "redirects": [],
+    "sha": "1e9a54206d68d7726b86f53808b2622527a209e7"
+  },
+  {
+    "slug": "best-ui-frameworks-shadcn-vs-mui-vs-antd",
+    "title": "Best UI Frameworks: Shadcn vs. MUI vs. AntD",
+    "description": "Compare Shadcn/ui, Material UI, and Ant Design. Discover which React framework fits your project needs best, from customization to development speed.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-15T16:01:48.470Z",
+    "updatedTime": "2026-07-15T16:01:48.470Z",
+    "chatId": "71e3275a-b785-4b19-8dc0-819f90ce474d",
+    "redirects": [],
+    "sha": "acc827d02d338abfa692192b498d4eb3d9c4e117"
+  },
+  {
+    "slug": "orchestrating-autonomous-coding-agents-with-aws",
+    "title": "Orchestrating Autonomous Coding Agents with AWS",
+    "description": "Master the Supervisor pattern. Use AWS Step Functions and ECS to build cyclic AI coding workflows that handle context and leverage GitHub CLI.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-15T03:09:59.070Z",
+    "updatedTime": "2026-07-15T03:09:59.070Z",
+    "chatId": "f85ae139-6b8c-416f-adb0-491351c60806",
+    "redirects": [
+      "f85ae139-6b8c-416f-adb0-491351c60806",
+      "orchestrating-autonomous-coding-agents"
+    ],
+    "sha": "2363a7c1be6cd0610572e332d234fd295b966084"
+  },
+  {
+    "slug": "a-low-friction-blueprint-for-multiple-products",
+    "title": "A Low-Friction Blueprint for Multiple Products",
+    "description": "Stop cold calling. Learn to market your SaaS and apps using SEO, partnerships, and cross-promotion. A sustainable guide for introverted founders.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-12T02:01:43.696Z",
+    "updatedTime": "2026-07-12T02:01:43.696Z",
+    "chatId": "532bbbc6-5f96-4d42-ac57-44918e921941",
+    "redirects": [
+      "532bbbc6-5f96-4d42-ac57-44918e921941"
+    ],
+    "sha": "8da43b57f76bcfd63c59ec724098859438ee5b5a"
+  },
+  {
+    "slug": "single-responsibility-rule-or-trap",
+    "title": "Single Responsibility: Rule or Trap?",
+    "description": "Does your function really do just one thing? Explore the pros and cons of the Single Responsibility Principle and avoid over-engineering.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-11T15:13:12.844Z",
+    "updatedTime": "2026-07-11T15:13:12.844Z",
+    "chatId": "fa100b19-0cfc-4402-8723-c1c95b9bbfa6",
+    "redirects": [
+      "fa100b19-0cfc-4402-8723-c1c95b9bbfa6"
+    ],
+    "sha": "c88c62f6e76851b2444bb4b0e564a94d220a68df"
+  },
+  {
+    "slug": "answer-engine-optimization-how-to-audit-your-website",
+    "title": "Answer Engine Optimization: How to Audit Your Website",
+    "description": "Learn how to perform an AEO audit to capture featured snippets. Discover essential tools to rate your site and master the \"zero-click\" search era.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-07-04T02:44:09.570Z",
+    "updatedTime": "2026-07-04T02:44:09.570Z",
+    "chatId": "59b4cd32-8870-43f6-9b89-722ea8856aca",
+    "redirects": [
+      "59b4cd32-8870-43f6-9b89-722ea8856aca"
+    ],
+    "sha": "c044687b0f9114fe8c66f2ca330ff2d6cc080e7b"
+  },
+  {
+    "slug": "from-seo-to-aeo-the-ai-optimization-guide",
+    "title": "From SEO to AEO: The AI Optimization Guide",
+    "description": "Discover AEO (AI Engine Optimization) and how it transforms search. Learn to use JSON-LD to become the trusted source for AI answers.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-30T04:42:47.113Z",
+    "updatedTime": "2026-06-30T04:42:47.113Z",
+    "chatId": "b6cae985-65ca-4a35-af9d-c0789797c9c3",
+    "redirects": [
+      "b6cae985-65ca-4a35-af9d-c0789797c9c3"
+    ],
+    "sha": "8c5d9479b4fecd4e1986287c1912c131ed945223"
+  },
+  {
+    "slug": "from-chat-log-to-blog-the-best-tools",
+    "title": "From Chat Log to Blog: The Best Tools",
+    "description": "Transform raw AI chat logs into professional blog posts. Explore the best tools, from ChatGPT to Jasper, for turning transcripts into engaging content.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-25T20:17:21.154Z",
+    "updatedTime": "2026-06-25T20:17:21.154Z",
+    "chatId": "3bd8f981-438a-47e6-8a2c-a47954f11ca2",
+    "redirects": [
+      "3bd8f981-438a-47e6-8a2c-a47954f11ca2"
+    ],
+    "sha": "749b6d48ba640ba12f2ce0afb185807aa9be1fa1"
+  },
+  {
+    "slug": "how-to-get-users-without-self-promotion",
+    "title": "How to Get Users Without Self-Promotion",
+    "description": "You built it, but nobody came. Don't quit. Learn how to get users without self-promotion or friends using SEO and pull marketing strategies.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-25T04:09:38.348Z",
+    "updatedTime": "2026-06-25T04:09:38.348Z",
+    "chatId": "00b934b5-b382-4bbe-85c8-63fffeccfe11",
+    "redirects": [
+      "00b934b5-b382-4bbe-85c8-63fffeccfe11"
+    ],
+    "sha": "f27216a4905a478ca12cdefe95a19eb356566671"
+  },
+  {
+    "slug": "bypass-google-login-auto-generate-videos-with-playwright",
+    "title": "Bypass Google Login & Auto-Generate Videos with Playwright",
+    "description": "Learn to bypass Google Auth using Playwright cookies and automate high-quality screencast videos for launches and demos in minutes.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-23T18:15:47.319Z",
+    "updatedTime": "2026-06-23T18:15:47.319Z",
+    "chatId": "e736d0ff-55ca-432d-a5e4-410ea48106e6",
+    "redirects": [
+      "e736d0ff-55ca-432d-a5e4-410ea48106e6"
+    ],
+    "sha": "d2a3f87bdd7c33186506566f4b9e40428c59a3e4"
+  },
+  {
+    "slug": "naming-a-federal-business-why-simplicity-won",
+    "title": "Naming a Federal Business: Why Simplicity Won",
+    "description": "Explore the journey of naming a Canadian federal business. Learn why legal availability and branding made \"Vijay T Labs Inc.\" the final choice.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-21T05:25:08.568Z",
+    "updatedTime": "2026-06-21T05:25:08.568Z",
+    "chatId": "8fd67d5d-b152-46d9-b69e-7ba343b49c54",
+    "redirects": [
+      "8fd67d5d-b152-46d9-b69e-7ba343b49c54"
+    ],
+    "sha": "9ac9b6e7e115f4e9efafb48531a0cdfa6b6d2bfb"
+  },
+  {
+    "slug": "top-groq-alternatives-for-fast-audio-transcription",
+    "title": "Top Groq Alternatives for Fast Audio Transcription",
+    "description": "Groq is maxed out. Discover the best alternatives like Deepgram Nova and Lepton AI for fast, accurate, and affordable audio transcription today.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-13T00:58:03.520Z",
+    "updatedTime": "2026-06-13T00:58:03.520Z",
+    "chatId": "dfd38e65-568d-4843-803a-038c53f3102c",
+    "redirects": [
+      "dfd38e65-568d-4843-803a-038c53f3102c"
+    ],
+    "sha": "b8d9a087af0973c1306425720476b48850936d93"
+  },
+  {
+    "slug": "how-to-start-a-canadian-online-business-as-a-solo-founder",
+    "title": "How to Start a Canadian Online Business as a Solo Founder",
+    "description": "How to set up a Canadian online business as a solo founder. Compare sole proprietorship vs. corporation, plus tips on residency, costs, and banking.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-11T04:44:10.438Z",
+    "updatedTime": "2026-06-11T04:44:10.438Z",
+    "chatId": "986e2b06-fb35-4d9f-9f32-baadcd683993",
+    "redirects": [
+      "986e2b06-fb35-4d9f-9f32-baadcd683993"
+    ],
+    "sha": "34a0f859243b50fc788904db44cff8c35b839aab"
+  },
+  {
+    "slug": "fixing-online-education-with-ai-micro-learning",
+    "title": "Fixing Online Education with AI Micro-Learning",
+    "description": "Stop wasting time on what you know. This AI-powered learning concept offers granular test-outs and 5-minute lessons for efficient upskilling.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-06-02T03:44:33.137Z",
+    "updatedTime": "2026-06-02T03:44:33.137Z",
+    "chatId": "d2f3c3eb-b489-4cf8-b97e-f75cbcea6c72",
+    "redirects": [
+      "d2f3c3eb-b489-4cf8-b97e-f75cbcea6c72"
+    ],
+    "sha": "960b9b606ac3d7e6e668ad968c59a94e9262fc17"
+  },
+  {
+    "slug": "cloudflare-vs-google-analytics-why-the-numbers-don-t-match",
+    "title": "Cloudflare vs. Google Analytics: Why the Numbers Don't Match",
+    "description": "Confused by mismatched data? Learn why Cloudflare and Google Analytics numbers differ, including bot traffic and how to fix the 'DNS Only' setting.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-05-23T13:32:05.978Z",
+    "updatedTime": "2026-05-23T13:32:05.978Z",
+    "chatId": "009cd32f-cc99-4637-bf31-bcde11bfc749",
+    "redirects": [
+      "009cd32f-cc99-4637-bf31-bcde11bfc749",
+      "why-google-analytics-reports-higher-traffic-than-cloudflare"
+    ],
+    "sha": "9130f4cecc993c7e95aaba3bde04c8aec39016b3"
+  },
+  {
+    "slug": "production-ready-ai-agents-langchain-langgraph-and-rag-architecture-guide",
+    "title": "Production‑Ready AI Agents: LangChain, LangGraph, and RAG Architecture Guide",
+    "description": "Step‑by‑step guide to building, testing, and deploying production‑grade AI agents with LangChain, LangGraph, and Haystack on Kubernetes, covering observability.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-12T03:19:53.862Z",
+    "updatedTime": "2026-03-12T03:19:53.862Z",
+    "chatId": "81317beb-b211-474d-8e81-557869e9b465",
+    "redirects": [
+      "81317beb-b211-474d-8e81-557869e9b465"
+    ],
+    "sha": "ed290420a683e8ca20c82019a5cfdf044d8f86f6"
+  },
+  {
+    "slug": "webrtc-vs-websockets-when-to-use-each-for-real-time-apps",
+    "title": "WebRTC vs WebSockets: When to Use Each for Real‑Time Apps",
+    "description": "Explore the differences between WebRTC and WebSockets—transport, latency, security, scalability—and see which fits video calls, chat, gaming or telemetry.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:42:36.165Z",
+    "updatedTime": "2026-03-08T03:42:36.165Z",
+    "chatId": "4c86d7a1-cc91-47f9-9853-1f878a2973d4",
+    "redirects": [
+      "4c86d7a1-cc91-47f9-9853-1f878a2973d4"
+    ],
+    "sha": "7017cd05f6fd716832dc0b510565318e3b93affb"
+  },
+  {
+    "slug": "svg-vs-canvas-performance-cut-offs-benchmarking-hybrid-strategies",
+    "title": "SVG vs Canvas: Performance Cut‑offs, Benchmarking & Hybrid Strategies",
+    "description": "A practical guide to choosing SVG or Canvas, with performance limits, benchmarks, optimizations, and hybrid strategies.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:42:28.984Z",
+    "updatedTime": "2026-03-08T03:42:28.984Z",
+    "chatId": "0a1ca52e-64cc-4dff-9adf-85f9ed09c554",
+    "redirects": [
+      "0a1ca52e-64cc-4dff-9adf-85f9ed09c554"
+    ],
+    "sha": "5771b5c585ddb081f0107172081c997d56f90369"
+  },
+  {
+    "slug": "deploy-automated-pr-preview-environments-with-aws-copilot-and-github-actions",
+    "title": "Deploy Automated PR Preview Environments with AWS Copilot and GitHub Actions",
+    "description": "Step‑by‑step guide to auto‑create isolated preview environments per PR with AWS Copilot and GitHub Actions, including DB schema cloning, secret injection, and automatic cleanup.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:42:12.446Z",
+    "updatedTime": "2026-03-08T03:42:12.446Z",
+    "chatId": "f0796fbd-9c3d-445e-a547-f702aba34682",
+    "redirects": [
+      "f0796fbd-9c3d-445e-a547-f702aba34682"
+    ],
+    "sha": "e5d77f14293fc0f594ce4090df1bf0e07d621e30"
+  },
+  {
+    "slug": "outbox-pattern-explained-reliable-event-publishing-without-transaction-rollbacks",
+    "title": "Outbox Pattern Explained: Reliable Event Publishing Without Transaction Rollbacks",
+    "description": "Learn how the Outbox Pattern atomically stores updates, guarantees event delivery, retries on broker failures, and routes errors to a dead‑letter queue.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-03-08T03:42:05.234Z",
+    "updatedTime": "2026-03-08T03:42:05.234Z",
+    "chatId": "57724dc7-eee7-471d-8d95-be458b764ed8",
+    "redirects": [
+      "57724dc7-eee7-471d-8d95-be458b764ed8"
+    ],
+    "sha": "3aa9dc87f37b6129e7ec144b5225b234ceacf12e"
+  },
+  {
+    "slug": "rust-s-built-in-types-scalars-compounds-enums-and-more",
+    "title": "Rust’s Built‑In Types: Scalars, Compounds, Enums, and More",
+    "description": "Quick reference to Rust’s core types: ints, floats, bool, char, tuples, arrays, slices, structs, enums, references, String, Option, Result, Vec, pointers.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "kb",
+    "createdTime": "2026-03-08T03:42:01.002Z",
+    "updatedTime": "2026-03-08T03:42:01.002Z",
+    "chatId": "14b7be9d-7aef-4dbe-ba6b-ba11dba3fb7b",
+    "redirects": [
+      "14b7be9d-7aef-4dbe-ba6b-ba11dba3fb7b"
+    ],
+    "sha": "be0361e5a9494b2da979f19d0f9bde6f82caeeca"
+  },
+  {
+    "slug": "authenticate-docker-with-amazon-ecr-quick-cli-login-guide",
+    "title": "Authenticate Docker with Amazon ECR: Quick CLI Login Guide",
+    "description": "Authenticate Docker with Amazon ECR using the AWS CLI. This guide shows how to retrieve a login token, log in, avoid errors, and push or pull images.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:41:49.255Z",
+    "updatedTime": "2026-03-08T03:41:49.255Z",
+    "chatId": "fc70c93f-bdf8-4a54-bd57-7f09cb017553",
+    "redirects": [
+      "fc70c93f-bdf8-4a54-bd57-7f09cb017553"
+    ],
+    "sha": "2cde70cad5c676470e1a4616db4016cffa87c35b"
+  },
+  {
+    "slug": "composable-auth-checks-in-javascript-with-higher-order-functions",
+    "title": "Composable Auth Checks in JavaScript with Higher‑Order Functions",
+    "description": "Separate auth logic with pure predicates and reusable higher‑order wrappers, and compose rules using OR/AND operators.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:41:43.809Z",
+    "updatedTime": "2026-03-08T03:41:43.809Z",
+    "chatId": "a34639b7-b01b-40cb-a446-39394b43fd3e",
+    "redirects": [
+      "a34639b7-b01b-40cb-a446-39394b43fd3e"
+    ],
+    "sha": "12210ae17d1e48976e46b6114f0b0565c8df22fa"
+  },
+  {
+    "slug": "speed-up-next-js-development-on-macos-fix-slow-compilation",
+    "title": "Speed Up Next.js Development on macOS: Fix Slow Compilation",
+    "description": "Discover quick fixes for slow Next.js builds on macOS: enable Turbopack, upgrade Node, trim transpilePackages, disable security scans, and tune your IDE.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:41:38.080Z",
+    "updatedTime": "2026-03-08T03:41:38.080Z",
+    "chatId": "e24447e2-8164-44c9-b184-80160484223e",
+    "redirects": [
+      "e24447e2-8164-44c9-b184-80160484223e"
+    ],
+    "sha": "914dc0914dee0cf4b4ba47cb486ee46d922b4f4a"
+  },
+  {
+    "slug": "in-memory-caching-in-next-js-simple-strategies-with-1-hour-ttl",
+    "title": "In‑Memory Caching in Next.js: Simple Strategies with 1‑Hour TTL",
+    "description": "Explore three ways to add a one‑hour in‑memory cache to Next.js—using node‑cache, a lightweight Map wrapper, or built‑in unstable_cache—and get deployment tips.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:19:05.808Z",
+    "updatedTime": "2026-03-08T03:19:05.808Z",
+    "chatId": "35928e15-e226-4398-9efd-43325e52f914",
+    "redirects": [
+      "35928e15-e226-4398-9efd-43325e52f914"
+    ],
+    "sha": "28c6c61f664d08bc2278f13e0b5b59532cbd44fa"
+  },
+  {
+    "slug": "getting-started-with-chromadb-on-macos-install-run-and-build-a-rag-pipeline",
+    "title": "Getting Started with ChromaDB on macOS: Install, Run, and Build a RAG Pipeline",
+    "description": "Step‑by‑step guide to install ChromaDB on macOS, run it embedded or via Docker, and create a simple RAG pipeline with OpenAI or local embeddings.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:18:45.869Z",
+    "updatedTime": "2026-03-08T03:18:45.869Z",
+    "chatId": "d43e4f10-c9ca-415b-9586-f5cbd036baeb",
+    "redirects": [
+      "d43e4f10-c9ca-415b-9586-f5cbd036baeb"
+    ],
+    "sha": "f9d5374756298967c71fddc9a680ac8efa737acc"
+  },
+  {
+    "slug": "polished-responsive-css-for-server-generated-markdown-posts",
+    "title": "Polished, Responsive CSS for Server‑Generated Markdown Posts",
+    "description": "Learn how to style server‑side Markdown output with a self‑contained, dark‑mode ready CSS sheet that ensures readability, responsiveness, and a modern blog look—all scoped to a .message wrapper.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T03:18:36.956Z",
+    "updatedTime": "2026-03-08T03:18:36.956Z",
+    "chatId": "750366e3-14f8-4cd1-8330-8a47b558960b",
+    "redirects": [
+      "750366e3-14f8-4cd1-8330-8a47b558960b"
+    ],
+    "sha": "0ab3e18a81130319d16e4e6be60fd0b35bae2ad2"
+  },
+  {
+    "slug": "secure-ecs-container-config-replace-environment-variables-with-secrets-manager",
+    "title": "Secure ECS Container Config: Replace Environment Variables with Secrets Manager",
+    "description": "Learn how to migrate environment variables to AWS Secrets Manager for ECS tasks using JSON, CloudFormation, CDK, and Terraform, with IAM, rotation, tips.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-03-08T02:37:17.903Z",
+    "updatedTime": "2026-03-08T02:37:17.903Z",
+    "chatId": "a76495d3-e810-4779-b2f8-58dc2d8494ed",
+    "redirects": [
+      "a76495d3-e810-4779-b2f8-58dc2d8494ed",
+      "securely-inject-secrets-into-ecs-tasks-with-aws-secrets-manager"
+    ],
+    "sha": "22f514c8b79d72aa8773406f20c25bf1cba7d5b5"
+  }
+]
