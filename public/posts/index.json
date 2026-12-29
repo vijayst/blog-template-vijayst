@@ -5,12 +5,12 @@
     "description": "Learn when to use simple filters and overlays versus AI segmentation for skin tones, hair swaps, background removal, and clothing changes in RN apps.",
     "author": "Vijay T",
     "coverImage": "",
-    "type": "ex",
+    "type": "ar",
     "createdTime": "2026-12-29T19:27:41.691Z",
-    "updatedTime": "2026-12-29T19:27:41.691Z",
+    "updatedTime": "2026-12-29T20:04:32.614Z",
     "chatId": "f83d2d96-e8fc-4e9d-b583-fe3d0d007f79",
     "redirects": [],
-    "sha": "c2a0280b9a536949c3b2ba7a2ca83966ed907bbb"
+    "sha": "c38610437d17f1f64a38dc6dc9e5fe53350ed98f"
   },
   {
     "slug": "authority-layer-challenge-switching-agents-and-providers-in-purchases",

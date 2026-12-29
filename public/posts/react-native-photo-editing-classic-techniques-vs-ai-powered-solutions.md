@@ -4,9 +4,9 @@ title: "React Native Photo Editing: Classic Techniques vs AI‑Powered Solutions
 description: Learn when to use simple filters and overlays versus AI segmentation for skin tones, hair swaps, background removal, and clothing changes in RN apps.
 author: Vijay T
 coverImage: ""
-type: ex
+type: ar
 createdTime: 2026-12-29T19:27:41.691Z
-updatedTime: 2026-12-29T19:27:41.691Z
+updatedTime: 2026-12-29T20:04:32.614Z
 chatId: f83d2d96-e8fc-4e9d-b583-fe3d0d007f79
 redirects: []
 ---
