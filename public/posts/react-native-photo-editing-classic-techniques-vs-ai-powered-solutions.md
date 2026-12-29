@@ -1,401 +1,108 @@
 ---
 slug: react-native-photo-editing-classic-techniques-vs-ai-powered-solutions
-title: "React Native Photo Editing: Classic Techniques vs AI‑Powered Solutions"
-description: Learn when to use simple filters and overlays versus AI segmentation for skin tones, hair swaps, background removal, and clothing changes in RN apps.
+title: "React Native Photo Editing: When Do You Need AI?"
+description: Build a hair-color preview in React Native, learn when to use segmentation, and fix a common bug that shifts the mask when you export a photo.
 author: Vijay T
 coverImage: ""
 type: ar
 createdTime: 2026-12-29T19:27:41.691Z
-updatedTime: 2026-12-29T20:04:32.614Z
+updatedTime: 2026-12-29T20:23:26.464Z
 chatId: f83d2d96-e8fc-4e9d-b583-fe3d0d007f79
 redirects: []
 ---
-## Overview  
+A user picks a selfie, taps **Copper**, and drags a slider. Their hair turns red. So does the brick wall behind them.
 
-Transforming a user‑photo in a React Native app can involve a wide range of operations, from simple color adjustments to complex visual edits such as swapping hairstyles or clothing. Below is a practical guide that covers:
+The filter did exactly what you asked. It changed every pixel that matched a particular range of browns. The user had a different rule in mind. They wanted to change the color of their hair, whatever color the wall happened to be.
 
-1. **What can be done with classic image‑processing techniques (no AI).**  
-2. **When you’ll need AI‑based tools and why.**  
-3. **A step‑by‑step implementation plan using popular React Native libraries.**  
-4. **Sample code snippets for each task.**  
+That difference is where I’d start designing a photo editor in React Native. **Who decides which pixels to edit? And does the edit need to create anything the camera never captured?**
 
-Feel free to cherry‑pick the sections that fit your project scope.
+## Three requests that sound almost identical
 
----
+Consider what happens when you add three buttons to a portrait editor.
 
-## 1. What’s Possible Without AI?  
+- **Warm up the photo.** Apply a color adjustment across the frame. A conventional filter can do this.
+- **Warm up my hair.** Apply the same adjustment through a mask. The user can paint that mask, or a segmentation model can estimate it.
+- **Give me bangs.** The camera captured a forehead where the user wants hair. A mask can tell you where to draw, but you still need a source for the new strands. A movable overlay might suit a playful preview. A convincing result across different poses and lighting may call for a generative model.
 
-| Desired Edit | Classic Technique | Limitations |
-|--------------|-------------------|-------------|
-| **Skin‑tone adjustment** | Apply a color‑matrix filter or hue‑rotate + saturation adjustments. | Works only for global tone changes; cannot selectively target only skin regions. |
-| **Blemish removal / smoothing** | Use a blur or “beauty” filter (Gaussian blur, median filter) on a mask that covers the face. | Requires a mask that precisely isolates the face; subtle texture details may be lost. |
-| **Background replacement** | Use a chroma‑key (green screen) approach or manual polygon mask + compositing. | Manual mask creation is tedious; results depend on how cleanly the subject separates from the background. |
-| **Changing attire** | Overlay a pre‑designed PNG/T‑shirt image on top of the body region. | Must have a perfect mask for the body; only works for a limited set of clothing styles. |
-| **Hair‑style swap** | Overlay a PNG hair asset onto a face mask. | Very limited – you need exact positioning, scale, and a mask that matches the head shape. |
+For the second button, the most useful thing AI can give you is a selection you can reuse. Once you have it, the user can try copper, burgundy and blue without running the model three more times.
 
-### Takeaway  
+## Build the color slider first
 
-If you’re happy with **pre‑defined overlays** and **global color tweaks**, you can achieve a decent result using pure image‑processing libraries. However, **precise, automatic segmentation** (e.g., separating hair from skin, detecting facial landmarks, extracting the subject from a complex background) is extremely hard to do reliably without AI.
+Start with one portrait and a hand-painted grayscale mask. White marks hair, black protects the rest of the photo, and gray allows a partial effect. This gives you a way to judge the color adjustment before you introduce any uncertainty about the selection.
 
----
+For a single color channel, the blend looks like this.
 
-## 2. When AI Becomes Inevitable  
-
-| Feature | Why AI Helps | Typical AI Solutions |
-|---------|--------------|----------------------|
-| **Accurate hair‑style change** | Requires detecting hair region, shape, and orientation. | Deep learning models for hair segmentation + style‑transfer networks. |
-| **Skin‑tone correction only on skin** | Must isolate skin pixels from other parts of the image. | Face‑parsing or semantic segmentation models (e.g., BiSeNet, FaceParser). |
-| **Blemish removal that preserves texture** | Needs to identify blemishes, then inpaint them. | GAN‑based retouching (e.g., Pix2Pix, StyleGAN) or classic inpainting nets. |
-| **Dynamic background removal** | Must separate foreground from arbitrarily complex backgrounds. | Mobile‑friendly segmentation models (e.g., DeeplabV3‑MobileNet, BodyPix). |
-| **Clothing swap with realistic drape** | Requires 3‑D awareness of body pose. | Pose‑estimation + virtual try‑on pipelines (e.g., DensePose, SMPL). |
-
-If your app’s core value relies on **high‑quality, automated edits**, integrating an AI component (either on‑device with TensorFlow Lite / ONNX, or via a cloud API) will give you the best user experience.
-
----
-
-## 3. Recommended Library Stack  
-
-| Category | Library (React Native) | Why It’s Useful |
-|----------|------------------------|-----------------|
-| **Image manipulation (crop, rotate, resize, basic filters)** | `expo-image-manipulator` (if you use Expo) **or** `react-native-image-editor` | Simple API, works on iOS & Android. |
-| **Advanced filters & color matrices** | `react-native-image-filter-kit` | Supports custom GLSL shaders, color‑matrix, blur, vignette, etc. |
-| **Canvas‑style compositing** | `react-native-canvas` or `gl-react-native` | Draw layers, masks, and overlays programmatically. |
-| **On‑device segmentation (AI)** | `@tensorflow/tfjs-react-native` + a pre‑trained model (e.g., BodyPix, MediaPipe Selfie Segmentation) | Runs inference locally, no network latency. |
-| **Cloud‑based AI (quick start)** | Remove.bg API, DeepAI, or Google Cloud Vision (for face detection) | Handles segmentation, background removal with a single HTTP call. |
-| **State & UI** | `react-native-reanimated`, `react-native-gesture-handler` | Smooth UI for editing (drag/scale overlays). |
-| **File handling** | `react-native-fs` or `expo-file-system` | Save the edited image to the device. |
-
----
-
-## 4. Implementation Roadmap  
-
-Below is a pragmatic workflow that starts with **no‑AI** techniques and progressively adds AI where it brings the biggest payoff.
-
-### Step 1 – Load & Display the Photo  
-
-```tsx
-import React, {useState} from 'react';
-import {Image, Button, View} from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
-
-export default function PhotoEditor() {
-  const [uri, setUri] = useState<string | null>(null);
-
-  const pickImage = async () => {
-    const result = await ImagePicker.launchImageLibraryAsync({
-      mediaTypes: ImagePicker.MediaTypeOptions.Images,
-    });
-    if (!result.cancelled) setUri(result.uri);
-  };
-
-  return (
-    <View style={{flex: 1, alignItems: 'center', justifyContent: 'center'}}>
-      <Button title="Choose Photo" onPress={pickImage} />
-      {uri && <Image source={{uri}} style={{width: 300, height: 400}} />}
-    </View>
-  );
+```ts
+function blendChannel(
+  original: number,
+  adjusted: number,
+  mask: number,     // 0 to 1
+  strength: number, // 0 to 1
+) {
+  return original + (adjusted - original) * mask * strength
 }
 ```
 
-> **Tip:** Use `expo-image-picker` for a quick start. If you’re not on Expo, swap it for `react-native-image-picker`.
+Suppose the original red channel is 80 and the warm filter takes it to 160. At half strength, a fully selected pixel reaches 120. A pixel on the edge with a mask value of 0.25 reaches 90. The brick wall stays at 80 wherever the mask is zero.
 
----
+The important choice is what goes into `adjusted`. Filling the hair with a flat copper color wipes out the highlights that make individual locks visible. Try shifting the hue and saturation while retaining variations in brightness. Test dark hair separately. A hue shift alone will do very little to pixels that are nearly black.
 
-### Step 2 – Global Color Adjustments (Skin‑Tone, Brightness, Contrast)  
+In React Native, I’d keep the selected color and slider strength in UI state and do the blending in a graphics layer such as [React Native Skia](https://shopify.github.io/react-native-skia/). The function above describes the math. Running a JavaScript loop over every pixel of a 12-megapixel photo on every slider event would be a poor way to implement it.
 
-```tsx
-import ImageManipulator from 'expo-image-manipulator';
+## Give the model one job
 
-// Example: Increase warmth (skin‑tone shift) and slightly boost contrast
-const adjustColors = async (uri: string) => {
-  const result = await ImageManipulator.manipulateAsync(
-    uri,
-    [
-      {
-        // Apply a custom color matrix (RGBA)
-        // This matrix adds a warm orange tint.
-        type: 'filter',
-        filter: {
-          matrix: [
-            1.2, 0,   0,   0, 10,   // Red channel
-            0,   1.1, 0,   0, 5,    // Green channel
-            0,   0,   1,   0, -5,   // Blue channel
-            0,   0,   0,   1, 0,    // Alpha
-          ],
-        },
-      },
-      {contrast: 1.1},
-    ],
-    {compress: 1, format: ImageManipulator.SaveFormat.PNG}
-  );
-  return result.uri;
-};
-```
+Once the hand-painted version looks right, replace the initial selection with a prediction. Google’s [MediaPipe Image Segmenter guide](https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter) lists separate models for people, hair and multiple selfie categories. A person mask includes the face and shirt, so it’s a poor choice for the copper slider even if it traces the silhouette perfectly.
 
-> **No‑AI note:** This changes the entire image’s tone. To limit it to skin only, you’d need a **skin mask** (see Step 4).
+For a still photo, run the hair model when the image changes. Pass the resulting mask to the renderer and keep it there while the user adjusts the color. If your integration returns a confidence map, you can use it as a starting point for a soft selection. A confidence score estimates how likely a pixel is to be hair. It doesn’t measure how much of a fine strand covers that pixel.
 
----
+Add a way to inspect the mask. A translucent overlay and a small **Add / Erase** brush let the user fix a missed curl or remove an eyebrow from the selection. Keep those corrections separate from the prediction so resetting a brush stroke doesn’t require another inference.
 
-### Step 3 – Simple Blemish Smoothing  
+## Why the mask shifts on export
 
-```tsx
-import {filter} from 'react-native-image-filter-kit';
+Imagine the user selects a 3000 × 4000 portrait. Your model accepts a 512 × 512 square. You preserve the aspect ratio, resize the portrait to 384 × 512, and add 64 pixels of padding on each side.
 
-const smoothFace = async (uri: string) => {
-  // Using a mild Gaussian blur on a circular mask around the face.
-  const result = await ImageManipulator.manipulateAsync(
-    uri,
-    [
-      {
-        type: 'blur',
-        radius: 5, // small radius keeps details
-      },
-    ],
-    {compress: 1, format: ImageManipulator.SaveFormat.PNG}
-  );
-  return result.uri;
-};
-```
+![A portrait scaled to 384 by 512 with 64 pixels of padding on each side. The hair mask must be cropped to the same central region before resizing.](/posts/images/4d01b3ebccb321e88cbebbe343fea98143d75fb410ef29b6214d9439ce045a45.png)
 
-> **Pro tip:** Combine the blur with a **high‑pass mask** to retain sharp edges (requires a custom GLSL shader).
+If you stretch the entire square mask back over the portrait, the selection contracts toward the center. The middle of the hair may look right while both temples lose their color. It’s tempting to try a better model. First, check whether you removed the padding.
 
----
+For a mask returned at the same resolution as the padded input, this helper gives you the rectangle to keep.
 
-### Step 4 – Adding AI‑Based Segmentation (Optional but Recommended)  
-
-#### 4.1 Install TensorFlow.js for React Native  
-
-```bash
-yarn add @tensorflow/tfjs @tensorflow/tfjs-react-native
-```
-
-#### 4.2 Load a pre‑trained body‑segmentation model  
-
-```tsx
-import * as tf from '@tensorflow/tfjs';
-import '@tensorflow/tfjs-react-native';
-import * as bodyPix from '@tensorflow-models/body-pix';
-
-// Call this once at app start
-await tf.ready();
-const net = await bodyPix.load({
-  architecture: 'MobileNetV1',
-  outputStride: 16,
-  multiplier: 0.75,
-  quantBytes: 2,
-});
-```
-
-#### 4.3 Generate a mask for the person  
-
-```tsx
-import {decodeJpeg, bundleResourceIO} from '@tensorflow/tfjs-react-native';
-import {Image} from 'react-native';
-
-const getPersonMask = async (uri: string) => {
-  const response = await fetch(uri);
-  const imageData = await response.blob();
-  const imageTensor = decodeJpeg(await imageData.arrayBuffer());
-
-  const segmentation = await net.segmentPerson(imageTensor, {
-    internalResolution: 'medium',
-    segmentationThreshold: 0.7,
-  });
-
-  // Convert the binary mask to a base64 PNG (or a Uint8Array) for further compositing.
-  const maskData = tf.tidy(() => {
-    const mask = tf.cast(segmentation.allPoses, 'float32');
-    // Expand to RGBA (white = foreground)
-    return tf.stack([mask, mask, mask, mask], 2);
-  });
-
-  const pngBase64 = await tf.browser.toPixels(maskData);
-  // Use the base64 string as an overlay mask in your canvas/compositing step.
-  return pngBase64;
-};
-```
-
-> **Result:** `maskData` isolates the person (including hair, skin, clothes). You can now apply operations **only** inside that mask, e.g., change hair style, adjust skin tone, replace background.
-
----
-
-### Step 5 – Background Replacement  
-
-```tsx
-import {Surface} from 'gl-react-native';
-import GL from 'gl-react';
-import {Image as GLImage} from 'gl-react-image';
-
-const BackgroundReplacer = ({foregroundUri, backgroundUri, maskBase64}) => (
-  <Surface width={300} height={400}>
-    <GL.Node
-      shader={GL.Shaders.create({
-        frag: `
-          precision highp float;
-          varying vec2 uv;
-          uniform sampler2D foreground;
-          uniform sampler2D background;
-          uniform sampler2D mask; // white = keep foreground
-
-          void main () {
-            vec4 fg = texture2D(foreground, uv);
-            vec4 bg = texture2D(background, uv);
-            vec4 m  = texture2D(mask, uv);
-            gl_FragColor = mix(bg, fg, m.r); // blend using mask's red channel
-          }
-        `,
-      }).frag}
-      uniforms={{
-        foreground: foregroundUri,
-        background: backgroundUri,
-        mask: `data:image/png;base64,${maskBase64}`,
-      }}
-    />
-  </Surface>
-);
-```
-
-**Result:** The person stays untouched while the background image is swapped out.
-
----
-
-### Step 6 – Hair‑Style Swap (Overlay Approach)  
-
-1. **Create or obtain PNG hair assets** with transparent backgrounds.  
-2. **Use the segmentation mask** to locate the head region (you can extract the head bounding box from the same `bodyPix` result).  
-3. **Render the hair asset on a draggable/scaleable layer** so the user can fine‑tune placement.
-
-```tsx
-import {PanGestureHandler} from 'react-native-gesture-handler';
-import Animated, {
-  useSharedValue,
-  useAnimatedStyle,
-  withSpring,
-} from 'react-native-reanimated';
-
-function DraggableHair({hairUri, initialX, initialY, initialScale}) {
-  const translateX = useSharedValue(initialX);
-  const translateY = useSharedValue(initialY);
-  const scale = useSharedValue(initialScale);
-
-  const animatedStyle = useAnimatedStyle(() => ({
-    transform: [
-      {translateX: translateX.value},
-      {translateY: translateY.value},
-      {scale: scale.value},
-    ],
-  }));
-
-  return (
-    <PanGestureHandler
-      onGestureEvent={event => {
-        translateX.value = withSpring(event.translationX + initialX);
-        translateY.value = withSpring(event.translationY + initialY);
-      }}
-    >
-      <Animated.Image
-        source={{uri: hairUri}}
-        style={[{width: 200, height: 200}, animatedStyle]}
-        resizeMode="contain"
-      />
-    </PanGestureHandler>
-  );
+```ts
+function fittedRect(width: number, height: number, side = 512) {
+  const scale = Math.min(side / width, side / height)
+  const w = Math.round(width * scale)
+  const h = Math.round(height * scale)
+  return {
+    originX: Math.floor((side - w) / 2),
+    originY: Math.floor((side - h) / 2),
+    width: w,
+    height: h,
+  }
 }
+
+// fittedRect(3000, 4000)
+// { originX: 64, originY: 0, width: 384, height: 512 }
 ```
 
-> **Note:** This method works well for **pre‑designed hairstyles**. For truly dynamic styles (e.g., “make hair curly”), you’ll need a generative model (StyleGAN, diffusion) which is **AI‑heavy**.
+Use the same rectangle when placing the input photo and cropping the output mask. Then resize the cropped mask to the photo’s dimensions. If your SDK already returns a mask aligned to the original image, skip this step. Applying the correction twice creates another alignment error.
 
----
+For file-based crops and resizes, [Expo ImageManipulator](https://docs.expo.dev/versions/latest/sdk/imagemanipulator/) provides both operations. If the mask is already a GPU texture, sample the corresponding rectangle directly in the renderer.
 
-### Step 7 – Clothing Swap  
+One quick test is to paint a dot near each temple, export the image, and inspect it at full size. If both dots move inward, check the padding. If they swap sides, check whether the selfie preview was mirrored. If they line up but the edge looks jagged, inspect the mask resolution.
 
-Similar to hair, but you’ll likely need **body pose estimation** to align the garment. The pipeline:
+## Apply the same reasoning to other edits
 
-1. Run a **pose detection model** (e.g., `@tensorflow-models/posenet` or MediaPipe Pose).  
-2. Map the detected keypoints (shoulders, hips, etc.) to the garment’s anchor points.  
-3. Render the garment PNG with `transform` (scale, rotate, translate) based on those anchors.
+| User request | First implementation to try | When to add a model |
+| --- | --- | --- |
+| Soften a blemish | Let the user tap the spot and blend a small patch of nearby texture. | Users want the app to locate blemishes automatically. |
+| Adjust warmth on skin | Apply a local color adjustment through a brush selection. | Selecting the face and exposed skin by hand takes too long. |
+| Replace the background | Use a color key for a controlled backdrop. | Users bring photos taken in arbitrary settings. Start with person segmentation and inspect fine edges. |
+| Preview a shirt | Position a garment overlay on a guided, front-facing pose. | The preview needs to handle crossed arms, folds and different poses. Evaluate virtual try-on with those examples. |
 
-```tsx
-import * as posenet from '@tensorflow-models/posenet';
+## What I’d ship first
 
-// After loading the image tensor:
-const pose = await posenet.estimateSinglePose(imageTensor, {
-  flipHorizontal: false,
-});
-```
+For a hair-color preview, I’d ship one automatic selection, a correction brush, a strength slider and a press-and-hold view of the original. I’d keep the source photo untouched and save the mask, brush strokes and color settings separately. On export, I’d replay those edits at the requested resolution instead of taking a screenshot of the preview.
 
-You can then compute rotation:
+Before adding more styles, I’d test a dark braid against a dark jacket, loose curls in backlight, and brown hair against that brick wall. Time the initial selection, slider response and full-resolution export separately on the slowest phone you support.
 
-```tsx
-const shoulderAngle = Math.atan2(
-  pose.keypoints[5].position.y - pose.keypoints[6].position.y,
-  pose.keypoints[5].position.x - pose.keypoints[6].position.x
-);
-```
-
-Apply that angle to the garment overlay.
-
----
-
-### Step 8 – Export the Final Image  
-
-```tsx
-import {captureRef} from 'react-native-view-shot';
-
-const saveEditedPhoto = async (viewRef) => {
-  const uri = await captureRef(viewRef, {
-    format: 'png',
-    quality: 1,
-    result: 'tmpfile',
-  });
-  // You now have a file URI you can upload or store locally.
-  return uri;
-};
-```
-
-Wrap the whole editing canvas (`Surface` + overlays) in a `View` and pass its ref to `captureRef`.
-
----
-
-## 5. Decision Matrix – Do You Need AI?  
-
-| Feature | Pure‑JS / Classic | AI‑Assisted | Recommended Path |
-|---------|------------------|------------|------------------|
-| Global color tweaks | ✅ | ❌ | Classic filters are enough. |
-| Simple blemish blur | ✅ (mask‑based) | ✅ (inpainting for better quality) | Start classic; upgrade if users demand realism. |
-| Background swap | ✅ (green‑screen or manual mask) | ✅ (segmentation models) | Use AI segmentation for “any photo” cases. |
-| Hair‑style change | ✅ (pre‑made overlay) | ✅ (hair‑segmentation + style‑transfer) | If you only need a few styles, go classic. |
-| Clothing change | ✅ (static PNG) | ✅ (pose‑aware virtual try‑on) | Classic for promotional apps; AI for e‑commerce try‑on. |
-
-If the **core product** is a fun “photo makeover” with a limited set of options, you can stay completely **non‑AI**. As soon as you want **automatic, high‑quality, user‑generated results**, integrating an AI model (either on‑device or via a cloud API) becomes the pragmatic choice.
-
----
-
-## 6. Performance & Platform Considerations  
-
-| Concern | Classic Approach | AI Approach |
-|---------|------------------|-------------|
-| **Bundle size** | Small (few KB). | AI models add 5–30 MB (MobileNet V1 ≈ 10 MB). |
-| **CPU/GPU load** | Light; works on low‑end devices. | Moderate to heavy; use TensorFlow Lite or on‑device GPU acceleration. |
-| **Latency** | Near‑instant. | 100‑300 ms for MobileNet segmentation on modern phones; higher if you off‑load to the cloud (network latency). |
-| **Privacy** | All processing local, no data leave the device. | On‑device AI stays local; cloud APIs send the image to a server (need user consent). |
-
-**Tips to keep things snappy:**
-
-* **Cache segmentation masks** for the same image (store in async storage).  
-* **Resize input images** to ≤ 720 px on the longest side before feeding them to a model – this cuts inference time dramatically.  
-* **Use `react-native-reanimated`** for UI gestures; it runs on the UI thread and feels fluid even while heavy processing runs in the background.  
-
----
-
-## 7. Sample End‑to‑End Flow (Pseudo‑Code)  
-
-```tsx
-// 1️⃣ Pick image
-// 2️⃣ Run BodyPix → personMask
-// 3️⃣ (Optional) Run FaceParser → skinMask
-// 4️⃣ Apply skin‑tone matrix only inside skinMask
-// 5️⃣ Blur skinMask → blemish smoothing
-// 6️⃣ Composite new background using personMask
-// 7️⃣ Add hairOverlay (draggable) on top of head region
-// 8️⃣ Add
+If the wall turns copper, work on the selection. If the hair looks painted on, work on the color adjustment. If the preview looks right and the saved photo is wrong, work on the coordinates. Each failure calls for a different fix.

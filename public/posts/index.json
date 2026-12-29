@@ -1,16 +1,16 @@
 [
   {
     "slug": "react-native-photo-editing-classic-techniques-vs-ai-powered-solutions",
-    "title": "React Native Photo Editing: Classic Techniques vs AI‑Powered Solutions",
-    "description": "Learn when to use simple filters and overlays versus AI segmentation for skin tones, hair swaps, background removal, and clothing changes in RN apps.",
+    "title": "React Native Photo Editing: When Do You Need AI?",
+    "description": "Build a hair-color preview in React Native, learn when to use segmentation, and fix a common bug that shifts the mask when you export a photo.",
     "author": "Vijay T",
     "coverImage": "",
     "type": "ar",
     "createdTime": "2026-12-29T19:27:41.691Z",
-    "updatedTime": "2026-12-29T20:04:32.614Z",
+    "updatedTime": "2026-12-29T20:23:26.464Z",
     "chatId": "f83d2d96-e8fc-4e9d-b583-fe3d0d007f79",
     "redirects": [],
-    "sha": "c38610437d17f1f64a38dc6dc9e5fe53350ed98f"
+    "sha": "840ea5e21d80369332323d06086cfaa0835b8652"
   },
   {
     "slug": "authority-layer-challenge-switching-agents-and-providers-in-purchases",
