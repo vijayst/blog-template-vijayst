@@ -1,5 +1,18 @@
 [
   {
+    "slug": "react-native-photo-editing-classic-techniques-vs-ai-powered-solutions",
+    "title": "React Native Photo Editing: Classic Techniques vs AI‑Powered Solutions",
+    "description": "Learn when to use simple filters and overlays versus AI segmentation for skin tones, hair swaps, background removal, and clothing changes in RN apps.",
+    "author": "Vijay T",
+    "coverImage": "",
+    "type": "ex",
+    "createdTime": "2026-12-29T19:27:41.691Z",
+    "updatedTime": "2026-12-29T19:27:41.691Z",
+    "chatId": "f83d2d96-e8fc-4e9d-b583-fe3d0d007f79",
+    "redirects": [],
+    "sha": "c2a0280b9a536949c3b2ba7a2ca83966ed907bbb"
+  },
+  {
     "slug": "authority-layer-challenge-switching-agents-and-providers-in-purchases",
     "title": "Authority Layer Challenge: Switching Agents and Providers in Purchases",
     "description": "Explore how ZLAR's Authority Layer manages agent handoffs and provider changes, ensuring safe, auditable decisions when switching purchase channels.",
