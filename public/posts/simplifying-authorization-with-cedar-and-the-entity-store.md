@@ -2,7 +2,7 @@
 slug: simplifying-authorization-with-cedar-and-the-entity-store
 title: Simplifying Authorization with Cedar and the Entity Store
 description: Explore Cedar, AWS's open-source policy engine. Learn how the Entity Store enables fine-grained, relationship-based authorization without messy code.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-08-13T04:11:00.219Z

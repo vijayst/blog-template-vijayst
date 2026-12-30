@@ -2,7 +2,7 @@
 slug: best-ui-frameworks-shadcn-vs-mui-vs-antd
 title: "Best UI Frameworks: Shadcn vs. MUI vs. AntD"
 description: Compare Shadcn/ui, Material UI, and Ant Design. Discover which React framework fits your project needs best, from customization to development speed.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-15T16:01:48.470Z

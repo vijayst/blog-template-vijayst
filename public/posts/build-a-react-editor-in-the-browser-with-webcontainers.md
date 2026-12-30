@@ -2,7 +2,7 @@
 slug: build-a-react-editor-in-the-browser-with-webcontainers
 title: Build a React Editor in the Browser with WebContainers
 description: Learn to build a snappy React code editor using client-side WebContainers. Eliminate server latency and costs by running Node.js directly in the browser.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-30T00:24:08.360Z

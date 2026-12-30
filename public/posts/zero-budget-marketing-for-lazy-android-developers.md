@@ -2,7 +2,7 @@
 slug: zero-budget-marketing-for-lazy-android-developers
 title: Zero-Budget Marketing for Lazy Android Developers
 description: Learn how to market your Android app with zero ads. Use code-driven strategies, ASO hacks, and smart shareability features to grow without money.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-06-23T15:20:13.086Z

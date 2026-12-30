@@ -2,7 +2,7 @@
 slug: engineering-production-ready-ai-agents
 title: Engineering Production-Ready AI Agents
 description: Build scalable, safe AI agents. Learn key architecture patterns, security guardrails for code execution, and the best tools for observability in production.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-26T23:41:28.850Z

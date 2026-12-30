@@ -2,7 +2,7 @@
 slug: guided-ar-kitchen-renovation-measuring-walls-not-corners
 title: "Guided AR Kitchen Renovation: Measuring Walls, Not Corners"
 description: Learn a unified iOS/Android workflow for accurate kitchen scans—tap two points per wall, auto‑generate hidden corners, verify with laser, and export a detailed RoomModel.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-10-04T03:34:41.437Z

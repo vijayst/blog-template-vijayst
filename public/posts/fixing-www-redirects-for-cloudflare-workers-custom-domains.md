@@ -2,7 +2,7 @@
 slug: fixing-www-redirects-for-cloudflare-workers-custom-domains
 title: Fixing www Redirects for Cloudflare Workers Custom Domains
 description: Learn why www.example.com returned a 522 error on Cloudflare Workers and how to add a proxied DNS record, create a redirect rule, and enable HTTPS for seamless 301 redirects.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-11-10T03:35:16.181Z

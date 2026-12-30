@@ -2,7 +2,7 @@
 slug: building-a-remote-mcp-server-for-lifelike-ai-video-production
 title: Building a Remote MCP Server for Lifelike AI Video Production
 description: Learn how to design a unified MCP server, async job queue, and storage to script, voice, and render AI videos with perfect lip sync and character consistency.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-27T03:34:56.243Z

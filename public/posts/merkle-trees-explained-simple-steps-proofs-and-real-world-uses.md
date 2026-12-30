@@ -2,7 +2,7 @@
 slug: merkle-trees-explained-simple-steps-proofs-and-real-world-uses
 title: "Merkle Trees Explained: Simple Steps, Proofs, and Real‑World Uses"
 description: Learn how Merkle trees work, from building hashes to verifying items with tiny proofs, and see their role in Bitcoin, Ethereum, Git and airdrops.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-07T17:29:18.666Z

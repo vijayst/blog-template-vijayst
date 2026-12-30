@@ -2,7 +2,7 @@
 slug: why-changing-your-domain-won-t-fix-traffic
 title: Why Changing Your Domain Won't Fix Traffic
 description: Low traffic? Don't rebrand. Learn why changing your domain name hurts SEO and how to fix your B2B feedback strategy with better marketing instead.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-08-03T01:45:58.163Z

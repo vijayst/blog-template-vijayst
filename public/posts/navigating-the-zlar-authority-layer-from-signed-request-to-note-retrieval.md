@@ -2,7 +2,7 @@
 slug: navigating-the-zlar-authority-layer-from-signed-request-to-note-retrieval
 title: "Navigating the ZLAR Authority Layer: From Signed Request to Note Retrieval"
 description: Learn how five key Python files in the ZLAR Authority Layer guide a delivery from request approval to recipient access, and which line can halt it.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-29T17:18:43.107Z

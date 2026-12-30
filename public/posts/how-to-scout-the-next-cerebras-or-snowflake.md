@@ -2,7 +2,7 @@
 slug: how-to-scout-the-next-cerebras-or-snowflake
 title: How to Scout the Next Cerebras or Snowflake
 description: Want to find the next Snowflake? Learn how to scout deep tech giants in hardware, software, and manufacturing before they go mainstream.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-07-25T17:17:29.505Z

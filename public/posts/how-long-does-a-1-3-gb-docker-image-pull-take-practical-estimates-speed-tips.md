@@ -2,7 +2,7 @@
 slug: how-long-does-a-1-3-gb-docker-image-pull-take-practical-estimates-speed-tips
 title: How Long Does a 1.3 GB Docker Image Pull Take? Practical Estimates & Speed Tips
 description: Pull times for a 1.3 GB Docker image from Docker Hub vs. Amazon ECR on EC2, with quick speed‑up tips.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-03-08T03:41:48.123Z

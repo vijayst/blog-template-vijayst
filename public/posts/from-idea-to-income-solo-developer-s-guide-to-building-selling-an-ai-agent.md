@@ -2,7 +2,7 @@
 slug: from-idea-to-income-solo-developer-s-guide-to-building-selling-an-ai-agent
 title: "From Idea to Income: Solo Developer's Guide to Building & Selling an AI Agent"
 description: Learn to select a profitable niche, quickly build an AI agent with LangChain & OpenAI, pick the right business model, launch, and scale—all as a solo developer.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-03-12T01:07:26.388Z

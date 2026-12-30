@@ -2,7 +2,7 @@
 slug: the-perfect-one-person-startup-idea
 title: The Perfect One-Person Startup Idea
 description: Stop building AI wrappers. Learn how to find a defensible one-person startup idea by mining public data for actionable business intelligence.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-05-23T13:35:22.503Z

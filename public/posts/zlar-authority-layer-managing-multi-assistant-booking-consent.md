@@ -2,7 +2,7 @@
 slug: zlar-authority-layer-managing-multi-assistant-booking-consent
 title: "ZLAR Authority Layer: Managing Multi‑Assistant Booking Consent"
 description: Explore how ZLAR's Authority Layer ensures safe handoffs between AI assistants, preventing duplicate flight bookings while respecting user approvals.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-28T19:48:02.211Z

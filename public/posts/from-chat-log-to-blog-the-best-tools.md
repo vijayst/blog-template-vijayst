@@ -2,7 +2,7 @@
 slug: from-chat-log-to-blog-the-best-tools
 title: "From Chat Log to Blog: The Best Tools"
 description: Transform raw AI chat logs into professional blog posts. Explore the best tools, from ChatGPT to Jasper, for turning transcripts into engaging content.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-25T20:17:21.154Z

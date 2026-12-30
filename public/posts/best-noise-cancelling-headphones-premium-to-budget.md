@@ -2,7 +2,7 @@
 slug: best-noise-cancelling-headphones-premium-to-budget
 title: "Best Noise-Cancelling Headphones: Premium to Budget"
 description: From Sony XM5 to budget Anker picks, find the perfect noise-cancelling headphones for your needs and budget in our comprehensive guide.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-07-12T20:59:37.052Z

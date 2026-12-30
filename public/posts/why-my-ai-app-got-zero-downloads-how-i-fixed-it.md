@@ -2,7 +2,7 @@
 slug: why-my-ai-app-got-zero-downloads-how-i-fixed-it
 title: Why My AI App Got Zero Downloads & How I Fixed It
 description: I published an AI course app but got zero downloads. Discover my mistakes with naming, ASO, and visibility, plus the strategy I used to fix the cold start problem.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-06-19T19:25:39.235Z

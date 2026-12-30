@@ -2,7 +2,7 @@
 slug: why-a-committed-note-refuses-to-read-inside-zlar-authority-layer-walkthrough
 title: Why a Committed Note Refuses to Read – Inside ZLAR Authority Layer Walkthrough
 description: Explore why a note fails to read after commit in ZLAR's Authority Layer, covering commit, deliver, read steps and the authority checks behind them.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-29T17:14:52.475Z

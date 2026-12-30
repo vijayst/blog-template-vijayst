@@ -2,7 +2,7 @@
 slug: marketing-free-developer-tools-without-going-viral
 title: Marketing Free Developer Tools Without Going Viral
 description: Stop screaming into the void. Learn guerrilla marketing tactics like GitHub sniper, Reddit bio tricks, and code-first demos to grow your free dev tool.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-06-17T02:32:46.779Z

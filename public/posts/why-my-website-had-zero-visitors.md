@@ -2,7 +2,7 @@
 slug: why-my-website-had-zero-visitors
 title: Why My Website Had Zero Visitors
 description: My new site had zero visits despite good SEO. Learn the hard truth about search indexing, passive marketing failure, and why branding matters for traffic.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-07-04T03:45:11.170Z

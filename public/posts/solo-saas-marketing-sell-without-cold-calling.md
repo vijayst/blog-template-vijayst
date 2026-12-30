@@ -2,7 +2,7 @@
 slug: solo-saas-marketing-sell-without-cold-calling
 title: "Solo SaaS Marketing: Sell Without Cold Calling"
 description: Stop cold calling local businesses. Learn 5 smart marketing strategies like Product-Led Growth and AppSumo to automate your SaaS sales and attract ideal customers.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-06-10T03:16:29.390Z

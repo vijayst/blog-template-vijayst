@@ -2,7 +2,7 @@
 slug: proven-ways-to-promote-your-sat-prep-app-to-students
 title: Proven Ways to Promote Your SAT Prep App to Students
 description: Discover cheap, high-impact tactics—daily video questions, Reddit/Discord presence, timed pushes, optimized store listings, referrals, and more—to quickly grow your SAT prep app.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-05T22:42:22.194Z

@@ -2,7 +2,7 @@
 slug: secure-ecs-container-config-replace-environment-variables-with-secrets-manager
 title: "Secure ECS Container Config: Replace Environment Variables with Secrets Manager"
 description: Learn how to migrate environment variables to AWS Secrets Manager for ECS tasks using JSON, CloudFormation, CDK, and Terraform, with IAM, rotation, tips.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T02:37:17.903Z

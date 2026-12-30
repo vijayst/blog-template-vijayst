@@ -2,7 +2,7 @@
 slug: top-groq-alternatives-for-fast-audio-transcription
 title: Top Groq Alternatives for Fast Audio Transcription
 description: Groq is maxed out. Discover the best alternatives like Deepgram Nova and Lepton AI for fast, accurate, and affordable audio transcription today.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-13T00:58:03.520Z

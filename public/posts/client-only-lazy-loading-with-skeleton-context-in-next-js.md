@@ -2,7 +2,7 @@
 slug: client-only-lazy-loading-with-skeleton-context-in-next-js
 title: Client‑Only Lazy Loading with Skeleton Context in Next.js
 description: Create a client‑only HOC that lazy‑loads components in Next.js, shows a skeleton via Context, and disables SSR.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-09-20T01:53:18.265Z

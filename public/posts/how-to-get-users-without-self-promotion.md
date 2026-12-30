@@ -2,7 +2,7 @@
 slug: how-to-get-users-without-self-promotion
 title: How to Get Users Without Self-Promotion
 description: You built it, but nobody came. Don't quit. Learn how to get users without self-promotion or friends using SEO and pull marketing strategies.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-25T04:09:38.348Z

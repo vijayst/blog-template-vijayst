@@ -2,7 +2,7 @@
 slug: how-mobile-wallets-secure-payments-tokens-cryptograms-and-counters
 title: "How Mobile Wallets Secure Payments: Tokens, Cryptograms, and Counters"
 description: Learn how Apple and Google wallets protect your card with tokenization, per‑transaction cryptograms, secret keys, and a rolling counter.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-10-06T04:06:51.972Z

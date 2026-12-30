@@ -2,7 +2,7 @@
 slug: splitting-zlar-on-chain-limits-user-devices-and-off-chain-coordination
 title: Letting a cloud agent pay from MetaMask on an iPhone
 description: An autonomous agent can prepare a payment. It should not be able to invent the authority for that payment
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-10-09T00:37:02.107Z

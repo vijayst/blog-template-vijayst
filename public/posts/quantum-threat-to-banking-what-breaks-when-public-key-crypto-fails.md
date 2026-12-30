@@ -2,7 +2,7 @@
 slug: quantum-threat-to-banking-what-breaks-when-public-key-crypto-fails
 title: "Quantum Threat to Banking: What Breaks When Public-Key Crypto Fails"
 description: Explore how a quantum computer would shatter RSA/ECC in banks, exposing logins, apps, payments, and interbank messaging while symmetric crypto stays safe.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-11-30T19:49:47.091Z

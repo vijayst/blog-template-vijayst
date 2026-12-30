@@ -2,7 +2,7 @@
 slug: composable-auth-checks-in-javascript-with-higher-order-functions
 title: Composable Auth Checks in JavaScript with Higher‑Order Functions
 description: Separate auth logic with pure predicates and reusable higher‑order wrappers, and compose rules using OR/AND operators.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:41:43.809Z

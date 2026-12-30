@@ -2,7 +2,7 @@
 slug: orchestrating-autonomous-coding-agents-with-aws
 title: Orchestrating Autonomous Coding Agents with AWS
 description: Master the Supervisor pattern. Use AWS Step Functions and ECS to build cyclic AI coding workflows that handle context and leverage GitHub CLI.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-15T03:09:59.070Z

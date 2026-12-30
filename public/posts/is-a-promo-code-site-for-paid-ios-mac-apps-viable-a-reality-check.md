@@ -2,7 +2,7 @@
 slug: is-a-promo-code-site-for-paid-ios-mac-apps-viable-a-reality-check
 title: Is a Promo Code Site for Paid iOS & Mac Apps Viable? A Reality Check
 description: A deep dive into the challenges of building a site that lists App Store promo codes, covering supply limits, trust issues, audience value, and developer incentives.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-11-19T03:42:14.111Z

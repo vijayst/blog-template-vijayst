@@ -2,7 +2,7 @@
 slug: channel-by-channel-playbook-to-get-ai-agents-to-crack-the-bramah-challenge
 title: Channel‑by‑Channel Playbook to Get AI Agents to Crack the Bramah Challenge
 description: "A practical guide for AI‑agent builders: use benchmark‑plus‑bounty messaging across Discords, MCP, crypto security, X, and Hacker News to drive real attempts."
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-10T00:33:28.637Z

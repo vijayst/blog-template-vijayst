@@ -2,7 +2,7 @@
 slug: understanding-irt-how-the-sat-measures-skill-with-b-and-item-difficulty
 title: "Understanding IRT: How the SAT Measures Skill with θ, b, and Item Difficulty"
 description: Learn how the Digital SAT uses Item Response Theory, the ability score θ, and question difficulty (b) to turn raw answers into a 200‑800 score.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-11-01T04:05:23.748Z

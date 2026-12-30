@@ -2,7 +2,7 @@
 slug: rust-s-built-in-types-scalars-compounds-enums-and-more
 title: "Rust’s Built‑In Types: Scalars, Compounds, Enums, and More"
 description: "Quick reference to Rust’s core types: ints, floats, bool, char, tuples, arrays, slices, structs, enums, references, String, Option, Result, Vec, pointers."
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-03-08T03:42:01.002Z

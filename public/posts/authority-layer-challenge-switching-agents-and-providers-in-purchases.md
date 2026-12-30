@@ -2,7 +2,7 @@
 slug: authority-layer-challenge-switching-agents-and-providers-in-purchases
 title: "Authority Layer Challenge: Switching Agents and Providers in Purchases"
 description: Explore how ZLAR's Authority Layer manages agent handoffs and provider changes, ensuring safe, auditable decisions when switching purchase channels.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: /posts/images/4438fc30e0112007ed762a7ce847b04329b0f8ab766e018d92d3082dd4c6c1f7.png
 type: ex
 createdTime: 2026-12-29T18:10:47.895Z

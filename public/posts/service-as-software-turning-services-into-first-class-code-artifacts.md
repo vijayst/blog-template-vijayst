@@ -2,7 +2,7 @@
 slug: service-as-software-turning-services-into-first-class-code-artifacts
 title: "Service as Software: When the Software Does the Work"
 description: How enterprises are moving from Software as a service to Service as software
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-10-28T00:10:43.977Z

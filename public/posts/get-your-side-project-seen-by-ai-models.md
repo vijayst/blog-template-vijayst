@@ -2,7 +2,7 @@
 slug: get-your-side-project-seen-by-ai-models
 title: Get Your Side Project Seen by AI Models
 description: Learn where indie hackers should list projects to get noticed by AI models like ChatGPT and Perplexity without using fake local listings.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-18T02:32:11.812Z

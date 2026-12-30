@@ -2,7 +2,7 @@
 slug: speed-up-next-js-development-on-macos-fix-slow-compilation
 title: "Speed Up Next.js Development on macOS: Fix Slow Compilation"
 description: "Discover quick fixes for slow Next.js builds on macOS: enable Turbopack, upgrade Node, trim transpilePackages, disable security scans, and tune your IDE."
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:41:38.080Z

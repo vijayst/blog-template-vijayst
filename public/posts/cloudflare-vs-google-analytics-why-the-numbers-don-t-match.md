@@ -2,7 +2,7 @@
 slug: cloudflare-vs-google-analytics-why-the-numbers-don-t-match
 title: "Cloudflare vs. Google Analytics: Why the Numbers Don't Match"
 description: Confused by mismatched data? Learn why Cloudflare and Google Analytics numbers differ, including bot traffic and how to fix the 'DNS Only' setting.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-05-23T13:32:05.978Z

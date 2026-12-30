@@ -2,7 +2,7 @@
 slug: traceability-vs-auditability-why-following-the-chain-isn-t-the-same-as-trusting-it
 title: "Traceability vs. Auditability: Why Following the Chain Isn’t the Same as Trusting It"
 description: Explore the difference between traceability and auditability, how they complement each other, and why both are essential for reliable systems.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-10-06T00:09:23.944Z

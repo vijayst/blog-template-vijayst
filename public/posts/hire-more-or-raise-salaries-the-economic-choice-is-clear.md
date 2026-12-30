@@ -2,7 +2,7 @@
 slug: hire-more-or-raise-salaries-the-economic-choice-is-clear
 title: Hire More or Raise Salaries? The Economic Choice is Clear
 description: Should you hire more or give raises? Discover why paying your existing team 20% more is financially smarter and operationally faster than adding headcount.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-08-03T20:32:03.359Z

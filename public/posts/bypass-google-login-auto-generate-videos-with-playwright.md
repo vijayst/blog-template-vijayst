@@ -2,7 +2,7 @@
 slug: bypass-google-login-auto-generate-videos-with-playwright
 title: Bypass Google Login & Auto-Generate Videos with Playwright
 description: Learn to bypass Google Auth using Playwright cookies and automate high-quality screencast videos for launches and demos in minutes.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-23T18:15:47.319Z

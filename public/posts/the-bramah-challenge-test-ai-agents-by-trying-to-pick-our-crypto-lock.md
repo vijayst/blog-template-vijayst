@@ -2,7 +2,7 @@
 slug: the-bramah-challenge-test-ai-agents-by-trying-to-pick-our-crypto-lock
 title: "The Bramah Challenge: Test AI Agents by Trying to Pick Our Crypto Lock"
 description: Join the Bramah Challenge—prove an AI can bypass our two‑step approval lock and steal funds for a 100 USDC reward.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-10T00:31:48.975Z

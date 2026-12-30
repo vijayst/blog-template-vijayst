@@ -2,7 +2,7 @@
 slug: getting-started-with-chromadb-on-macos-install-run-and-build-a-rag-pipeline
 title: "Getting Started with ChromaDB on macOS: Install, Run, and Build a RAG Pipeline"
 description: Step‑by‑step guide to install ChromaDB on macOS, run it embedded or via Docker, and create a simple RAG pipeline with OpenAI or local embeddings.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:18:45.869Z

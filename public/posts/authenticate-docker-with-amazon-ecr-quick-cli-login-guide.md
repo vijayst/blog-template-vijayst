@@ -2,7 +2,7 @@
 slug: authenticate-docker-with-amazon-ecr-quick-cli-login-guide
 title: "Authenticate Docker with Amazon ECR: Quick CLI Login Guide"
 description: Authenticate Docker with Amazon ECR using the AWS CLI. This guide shows how to retrieve a login token, log in, avoid errors, and push or pull images.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:41:49.255Z

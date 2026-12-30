@@ -2,7 +2,7 @@
 slug: dead-website-vs-live-app-where-to-focus
 title: "Dead Website vs. Live App: Where to Focus?"
 description: Dead website vs living app? Focus 100% on the app. Stop monetizing and ignore LLCs. Learn how to prioritize traction for real growth.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-07-24T03:49:55.228Z

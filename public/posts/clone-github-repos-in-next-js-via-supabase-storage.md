@@ -2,7 +2,7 @@
 slug: clone-github-repos-in-next-js-via-supabase-storage
 title: Clone GitHub Repos in Next.js via Supabase Storage
 description: Learn how to clone and access GitHub repositories in your Next.js app using Supabase Storage, avoiding serverless file system limitations.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-31T22:42:06.481Z

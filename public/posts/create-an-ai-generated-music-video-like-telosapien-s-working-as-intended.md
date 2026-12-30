@@ -2,7 +2,7 @@
 slug: create-an-ai-generated-music-video-like-telosapien-s-working-as-intended
 title: Create an AI‑Generated Music Video Like Telosapien’s "Working as Intended"
 description: Step‑by‑step guide to replicating the viral AI music video with locked‑in characters, fast cuts, lip‑sync, and DIY tool stacks.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-24T18:25:14.880Z

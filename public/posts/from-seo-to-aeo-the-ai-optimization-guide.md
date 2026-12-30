@@ -2,7 +2,7 @@
 slug: from-seo-to-aeo-the-ai-optimization-guide
 title: "From SEO to AEO: The AI Optimization Guide"
 description: Discover AEO (AI Engine Optimization) and how it transforms search. Learn to use JSON-LD to become the trusted source for AI answers.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-30T04:42:47.113Z

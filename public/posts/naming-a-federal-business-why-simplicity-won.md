@@ -2,7 +2,7 @@
 slug: naming-a-federal-business-why-simplicity-won
 title: "Naming a Federal Business: Why Simplicity Won"
 description: Explore the journey of naming a Canadian federal business. Learn why legal availability and branding made "Vijay T Labs Inc." the final choice.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-21T05:25:08.568Z

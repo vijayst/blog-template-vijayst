@@ -2,7 +2,7 @@
 slug: deploy-automated-pr-preview-environments-with-aws-copilot-and-github-actions
 title: Deploy Automated PR Preview Environments with AWS Copilot and GitHub Actions
 description: Step‑by‑step guide to auto‑create isolated preview environments per PR with AWS Copilot and GitHub Actions, including DB schema cloning, secret injection, and automatic cleanup.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:42:12.446Z

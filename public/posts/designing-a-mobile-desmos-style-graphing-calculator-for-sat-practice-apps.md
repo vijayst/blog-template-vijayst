@@ -2,7 +2,7 @@
 slug: designing-a-mobile-desmos-style-graphing-calculator-for-sat-practice-apps
 title: Designing a Mobile Desmos‑Style Graphing Calculator for SAT Practice Apps
 description: Explore a split‑pane, draggable bottom‑sheet UI that keeps questions visible while offering a full‑screen graphing calculator on portrait phones.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-27T03:18:42.851Z

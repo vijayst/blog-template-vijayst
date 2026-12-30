@@ -2,7 +2,7 @@
 slug: polished-responsive-css-for-server-generated-markdown-posts
 title: Polished, Responsive CSS for Server‑Generated Markdown Posts
 description: Learn how to style server‑side Markdown output with a self‑contained, dark‑mode ready CSS sheet that ensures readability, responsiveness, and a modern blog look—all scoped to a .message wrapper.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:18:36.956Z

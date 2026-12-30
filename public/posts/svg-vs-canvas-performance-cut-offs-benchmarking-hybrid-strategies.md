@@ -2,7 +2,7 @@
 slug: svg-vs-canvas-performance-cut-offs-benchmarking-hybrid-strategies
 title: "SVG vs Canvas: Performance Cut‑offs, Benchmarking & Hybrid Strategies"
 description: A practical guide to choosing SVG or Canvas, with performance limits, benchmarks, optimizations, and hybrid strategies.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:42:28.984Z

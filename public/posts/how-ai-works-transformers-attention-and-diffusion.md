@@ -2,7 +2,7 @@
 slug: how-ai-works-transformers-attention-and-diffusion
 title: "How AI Works: Transformers, Attention, and Diffusion"
 description: Discover the engines behind ChatGPT and Midjourney. We break down Encoders, Decoders, Self-Attention, and Diffusion models simply.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-08-01T02:02:57.239Z

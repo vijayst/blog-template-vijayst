@@ -2,7 +2,7 @@
 slug: managing-data-skew-partition-by-time-not-entity
 title: "Managing Data Skew: Partition by Time, Not Entity"
 description: Manage data skew in a 300M row table effectively. Learn why range partitioning by timestamp beats entity partitioning for performance, TTL, and maintenance.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-29T23:24:47.392Z

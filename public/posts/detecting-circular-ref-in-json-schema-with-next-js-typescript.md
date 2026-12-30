@@ -2,7 +2,7 @@
 slug: detecting-circular-ref-in-json-schema-with-next-js-typescript
 title: Detecting Circular $ref in JSON Schema with Next.js & TypeScript
 description: Learn to detect circular $ref loops in JSON Schema for Next.js—using a Set‑based client check and json-schema-ref-parser for server‑side validation.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-03-08T03:42:24.497Z

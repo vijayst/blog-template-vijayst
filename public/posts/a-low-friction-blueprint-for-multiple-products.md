@@ -2,7 +2,7 @@
 slug: a-low-friction-blueprint-for-multiple-products
 title: A Low-Friction Blueprint for Multiple Products
 description: Stop cold calling. Learn to market your SaaS and apps using SEO, partnerships, and cross-promotion. A sustainable guide for introverted founders.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-12T02:01:43.696Z

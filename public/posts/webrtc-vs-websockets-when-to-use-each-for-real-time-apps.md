@@ -2,7 +2,7 @@
 slug: webrtc-vs-websockets-when-to-use-each-for-real-time-apps
 title: "WebRTC vs WebSockets: When to Use Each for Real‑Time Apps"
 description: Explore the differences between WebRTC and WebSockets—transport, latency, security, scalability—and see which fits video calls, chat, gaming or telemetry.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:42:36.165Z

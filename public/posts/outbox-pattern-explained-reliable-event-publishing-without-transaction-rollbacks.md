@@ -2,7 +2,7 @@
 slug: outbox-pattern-explained-reliable-event-publishing-without-transaction-rollbacks
 title: "Outbox Pattern Explained: Reliable Event Publishing Without Transaction Rollbacks"
 description: Learn how the Outbox Pattern atomically stores updates, guarantees event delivery, retries on broker failures, and routes errors to a dead‑letter queue.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-03-08T03:42:05.234Z

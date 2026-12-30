@@ -2,7 +2,7 @@
 slug: how-to-fix-zero-app-downloads-on-google-play
 title: How to Fix Zero App Downloads on Google Play
 description: Get more app downloads! Learn how to pivot from generic apps to discoverable hits using specific keywords and avoiding common Google Play Store pitfalls.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ar
 createdTime: 2026-07-02T22:15:25.900Z

@@ -2,7 +2,7 @@
 slug: production-ready-ai-agents-langchain-langgraph-and-rag-architecture-guide
 title: "Production‑Ready AI Agents: LangChain, LangGraph, and RAG Architecture Guide"
 description: Step‑by‑step guide to building, testing, and deploying production‑grade AI agents with LangChain, LangGraph, and Haystack on Kubernetes, covering observability.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-12T03:19:53.862Z

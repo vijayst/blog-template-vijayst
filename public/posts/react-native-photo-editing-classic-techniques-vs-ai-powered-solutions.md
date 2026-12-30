@@ -2,7 +2,7 @@
 slug: react-native-photo-editing-classic-techniques-vs-ai-powered-solutions
 title: "React Native Photo Editing: When Do You Need AI?"
 description: Build a hair-color preview in React Native, learn when to use segmentation, and fix a common bug that shifts the mask when you export a photo.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-12-29T19:27:41.691Z

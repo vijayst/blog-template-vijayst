@@ -2,7 +2,7 @@
 slug: react-19-preview-concurrent-rendering-2-0-server-components-v2-jsx-compiler
 title: "React 19 Features: Concurrent Rendering 2.0, Server Components v2 & JSX Compiler"
 description: "Explore the React 19 features: default concurrent rendering, next‑gen Server Components, and a static JSX compiler that auto‑optimizes code."
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: kb
 createdTime: 2026-09-29T03:16:35.022Z

@@ -2,7 +2,7 @@
 slug: fixing-online-education-with-ai-micro-learning
 title: Fixing Online Education with AI Micro-Learning
 description: Stop wasting time on what you know. This AI-powered learning concept offers granular test-outs and 5-minute lessons for efficient upskilling.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-02T03:44:33.137Z

@@ -2,7 +2,7 @@
 slug: answer-engine-optimization-how-to-audit-your-website
 title: "Answer Engine Optimization: How to Audit Your Website"
 description: Learn how to perform an AEO audit to capture featured snippets. Discover essential tools to rate your site and master the "zero-click" search era.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-04T02:44:09.570Z

@@ -2,7 +2,7 @@
 slug: in-memory-caching-in-next-js-simple-strategies-with-1-hour-ttl
 title: "In‑Memory Caching in Next.js: Simple Strategies with 1‑Hour TTL"
 description: Explore three ways to add a one‑hour in‑memory cache to Next.js—using node‑cache, a lightweight Map wrapper, or built‑in unstable_cache—and get deployment tips.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-03-08T03:19:05.808Z

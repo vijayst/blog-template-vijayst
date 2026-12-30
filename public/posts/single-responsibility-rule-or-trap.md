@@ -2,7 +2,7 @@
 slug: single-responsibility-rule-or-trap
 title: "Single Responsibility: Rule or Trap?"
 description: Does your function really do just one thing? Explore the pros and cons of the Single Responsibility Principle and avoid over-engineering.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-07-11T15:13:12.844Z

@@ -2,7 +2,7 @@
 slug: how-to-start-a-canadian-online-business-as-a-solo-founder
 title: How to Start a Canadian Online Business as a Solo Founder
 description: How to set up a Canadian online business as a solo founder. Compare sole proprietorship vs. corporation, plus tips on residency, costs, and banking.
-author: Vijay T
+author: Vijay Thirugnanam
 coverImage: ""
 type: ex
 createdTime: 2026-06-11T04:44:10.438Z
