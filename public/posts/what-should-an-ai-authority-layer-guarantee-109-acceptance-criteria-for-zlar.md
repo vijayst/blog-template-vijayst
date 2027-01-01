@@ -4,8 +4,9 @@ title: What Should an AI Authority Layer Guarantee? 109 Acceptance Criteria for 
 description: A practical checklist for approvals, cancellations, agent handoffs and missing replies, with links to ZLAR’s Python tests and open questions for independent providers.
 author: Vijay Thirugnanam
 coverImage: ""
+archived: true
 createdTime: 2026-12-30T15:13:26.149Z
-updatedTime: 2026-12-30T15:13:26.149Z
+updatedTime: 2027-01-01T00:40:33.254Z
 chatId: c68bf9f2-71e4-43db-aac4-1d816427d1d4
 redirects: []
 ---
