@@ -4,9 +4,9 @@ title: Channel‑by‑Channel Playbook to Get AI Agents to Crack the Bramah Chal
 description: "A practical guide for AI‑agent builders: use benchmark‑plus‑bounty messaging across Discords, MCP, crypto security, X, and Hacker News to drive real attempts."
 author: Vijay Thirugnanam
 coverImage: ""
-type: ex
+archived: true
 createdTime: 2026-12-10T00:33:28.637Z
-updatedTime: 2026-12-10T00:39:34.652Z
+updatedTime: 2027-01-01T00:54:53.518Z
 chatId: b63886b1-a2d5-44bb-baf7-688b6619a2ab
 redirects: []
 ---
