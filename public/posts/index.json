@@ -54,11 +54,12 @@
     "description": "Learn how five key Python files in the ZLAR Authority Layer guide a delivery from request approval to recipient access, and which line can halt it.",
     "author": "Vijay Thirugnanam",
     "coverImage": "",
+    "archived": true,
     "createdTime": "2026-12-29T17:18:43.107Z",
-    "updatedTime": "2026-12-29T17:18:43.107Z",
+    "updatedTime": "2027-01-01T00:40:59.042Z",
     "chatId": "a413dd05-2566-4a41-bdf5-ff38ade84066",
     "redirects": [],
-    "sha": "33d538f6714fe922deb88aa132444b4ee8354e83"
+    "sha": "9679087db7553d9002ab3aae981807c19c0cb5a1"
   },
   {
     "slug": "why-a-committed-note-refuses-to-read-inside-zlar-authority-layer-walkthrough",

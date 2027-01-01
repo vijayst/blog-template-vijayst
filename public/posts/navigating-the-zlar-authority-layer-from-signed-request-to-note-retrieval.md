@@ -4,9 +4,9 @@ title: "Navigating the ZLAR Authority Layer: From Signed Request to Note Retriev
 description: Learn how five key Python files in the ZLAR Authority Layer guide a delivery from request approval to recipient access, and which line can halt it.
 author: Vijay Thirugnanam
 coverImage: ""
-type: ex
+archived: true
 createdTime: 2026-12-29T17:18:43.107Z
-updatedTime: 2026-12-29T17:18:43.107Z
+updatedTime: 2027-01-01T00:40:59.042Z
 chatId: a413dd05-2566-4a41-bdf5-ff38ade84066
 redirects: []
 ---
